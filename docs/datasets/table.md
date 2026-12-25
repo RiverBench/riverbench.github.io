@@ -1,4 +1,4 @@
-Dataset | <abbr title="Stream type">El. type</abbr> | <abbr title="Stream element count">Element count</abbr> | <abbr title="Statement (triple or quad) count">Statement count</abbr> | <abbr title="Does the dataset use RDF-star?">RDF-star</abbr>
+Dataset | <abbr title="Stream type">El. type</abbr> | <abbr title="Stream element count">Element count</abbr> | <abbr title="Statement (triple or quad) count">Statement count</abbr> | <abbr title="Does the dataset use RDF 1.2 triple terms?">Triple terms</abbr>
 --- | --- | --: | --: | :-:
 [`assist-iot-weather`](assist-iot-weather/index.md) | [graph](https://w3id.org/stax/dev/taxonomy#rdf-graph-stream) | 701,278 | 80,646,970 | :material-close:
 [`assist-iot-weather-graphs`](assist-iot-weather-graphs/index.md) | [timestamped named graph](https://w3id.org/stax/dev/taxonomy#timestamped-rdf-named-graph-stream) | 701,278 | 81,348,248 | :material-close:
