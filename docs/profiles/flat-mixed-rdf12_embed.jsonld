@@ -41,6 +41,9 @@
             "@id": "https://w3id.org/riverbench/datasets/citypulse-traffic/dev"
         },
         {
+            "@id": "https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev"
+        },
+        {
             "@id": "https://w3id.org/riverbench/datasets/osm2rdf-denmark/dev"
         },
         {
@@ -51,6 +54,9 @@
         },
         {
             "@id": "https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev"
+        },
+        {
+            "@id": "https://w3id.org/riverbench/datasets/lod-katrina/dev"
         }
     ],
     "identifier": "flat-mixed-rdf12",
