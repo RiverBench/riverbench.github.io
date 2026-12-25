@@ -101,7 +101,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#BenchmarkProtocol`
 Description | The parameters of a performed benchmark (rb:PerformedBenchmark). Instances of this class specify the RiverBench profile, task, systems, and metrics that were used in the benchmark.
 Super-classes |[irao:Protocol](http://ontology.ethereal.cz/irao/Protocol) (c)<br />
-Restrictions |[Uses metric](#usesMetric) (dp) **some** [xsd:string](http://www.w3.org/2001/XMLSchema#string) (c)<br />[Uses system under test](#usesSystemUnderTest) (op) **some** [System under test](#SystemUnderTest) (c)<br />[Uses benchmark profile](#usesProfile) (op) **some** [Benchmark profile](#Profile) (c)<br />[Uses benchmark task](#usesTask) (op) **some** [Benchmark task](#Task) (c)<br />
+Restrictions |[Uses benchmark task](#usesTask) (op) **some** [Benchmark task](#Task) (c)<br />[Uses metric](#usesMetric) (dp) **some** [xsd:string](http://www.w3.org/2001/XMLSchema#string) (c)<br />[Uses benchmark profile](#usesProfile) (op) **some** [Benchmark profile](#Profile) (c)<br />[Uses system under test](#usesSystemUnderTest) (op) **some** [System under test](#SystemUnderTest) (c)<br />
 
 ### Blank node count statistics <a name="BlankNodeCountStatistics"></a>
 Property | Value
@@ -123,7 +123,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#Category`
 Description | Class for benchmark categories in RiverBench. A category groups tasks and profiles that are compatible with each other. Each task and profile in a category has a name prefixed with the name of the category (e.g., all tasks in the "stream" category start with "stream-").
 Super-classes |[dcat:Resource](http://www.w3.org/ns/dcat#Resource) (c)<br />
-In domain of |[Has category member](#hasCategoryMember) (op)<br />[Has benchmark task](#hasTask) (op)<br />[Has benchmark profile](#hasProfile) (op)<br />
+In domain of |[Has benchmark profile](#hasProfile) (op)<br />[Has benchmark task](#hasTask) (op)<br />[Has category member](#hasCategoryMember) (op)<br />
 In range of |[In benchmark category](#inCategory) (fp)<br />[Has benchmark category](#hasCategory) (op)<br />
 
 ### Member of a benchmark category <a name="CategoryMember"></a>
@@ -132,7 +132,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#CategoryMember`
 Description | Superclass for both profiles and tasks
 Super-classes |[dcat:Resource](http://www.w3.org/ns/dcat#Resource) (c)<br />
-Sub-classes |[Benchmark profile](#Profile) (c)<br />[Benchmark task](#Task) (c)<br />
+Sub-classes |[Benchmark task](#Task) (c)<br />[Benchmark profile](#Profile) (c)<br />
 In domain of |[In benchmark category](#inCategory) (fp)<br />
 In range of |[Has category member](#hasCategoryMember) (op)<br />
 
@@ -174,7 +174,7 @@ URI | `https://w3id.org/riverbench/schema/metadata#Distribution`
 Description | A distribution of a dataset in the RiverBench benchmark suite.
 Super-classes |[dcat:Distribution](http://www.w3.org/ns/dcat#Distribution) (c)<br />
 Restrictions |[https://w3id.org/stax/ontology#hasStreamTypeUsage](https://w3id.org/stax/ontology#hasStreamTypeUsage) **some** [https://w3id.org/stax/ontology#ConcreteRdfStreamType](https://w3id.org/stax/ontology#ConcreteRdfStreamType) (c)<br />
-In domain of |[Has statistics set](#hasStatisticsSet) (op)<br />[Has file name](#hasFileName) (dp)<br />[Has distribution type](#hasDistributionType) (op)<br />
+In domain of |[Has distribution type](#hasDistributionType) (op)<br />[Has statistics set](#hasStatisticsSet) (op)<br />[Has file name](#hasFileName) (dp)<br />
 
 ### RiverBench distribution type <a name="DistributionType"></a>
 Property | Value
@@ -182,7 +182,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#DistributionType`
 Description | Type of dataset distribution, indicating the corresponding streaming task formulation.
 In range of |[Has distribution type](#hasDistributionType) (op)<br />
-Has members |[Partial distribution](#partialDistribution)<br />[Flat distribution (RDF Messages)](#flatDistribution)<br />[Full distribution](#fullDistribution)<br />[Stream distribution](#streamDistribution)<br />[Jelly-RDF 1.2 distribution](#jelly12Distribution)<br />[Jelly distribution](#jellyDistribution)<br />
+Has members |[Jelly-RDF 1.2 distribution](#jelly12Distribution)<br />[Full distribution](#fullDistribution)<br />[Stream distribution](#streamDistribution)<br />[Jelly distribution](#jellyDistribution)<br />[Flat distribution (RDF Messages)](#flatDistribution)<br />[Partial distribution](#partialDistribution)<br />
 
 ### Graph count statistics <a name="GraphCountStatistics"></a>
 Property | Value
@@ -239,9 +239,9 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#Profile`
 Description | Benchmark profile grouping several datasets in RiverBench. Each profile belongs to one benchmark category (rb:Category).
-Super-classes |[Member of a benchmark category](#CategoryMember) (c)<br />[Dataset series](#DatasetSeries) (c)<br />
-In domain of |[Has distribution shape](#hasDistributionShape) (op)<br />[Has dataset shape](#hasDatasetShape) (op)<br />[Is superset of profile](#isSupersetOfProfile) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />
-In range of |[Uses benchmark profile](#usesProfile) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />[Has benchmark profile](#hasProfile) (op)<br />[Is superset of profile](#isSupersetOfProfile) (op)<br />
+Super-classes |[Dataset series](#DatasetSeries) (c)<br />[Member of a benchmark category](#CategoryMember) (c)<br />
+In domain of |[Is superset of profile](#isSupersetOfProfile) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />[Has distribution shape](#hasDistributionShape) (op)<br />[Has dataset shape](#hasDatasetShape) (op)<br />
+In range of |[Is superset of profile](#isSupersetOfProfile) (op)<br />[Has benchmark profile](#hasProfile) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />[Uses benchmark profile](#usesProfile) (op)<br />
 
 ### Quoted triple count statistics <a name="QuotedTripleCountStatistics"></a>
 Property | Value
@@ -284,7 +284,7 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#Statistics`
 Description | Class for statistics objects about distributions
-Sub-classes |[Statement count statistics](#StatementCountStatistics) (c)<br />[Predicate count statistics](#PredicateCountStatistics) (c)<br />[Bytes per triple (byte density) statistics](#ByteDensityStatistics) (c)<br />[Graph count statistics](#GraphCountStatistics) (c)<br />[Object count statistics](#ObjectCountStatistics) (c)<br />[Literal count statistics](#LiteralCountStatistics) (c)<br />[Datatype literal count statistics](#DatatypeLiteralCountStatistics) (c)<br />[Simple literal count statistics](#SimpleLiteralCountStatistics) (c)<br />[Language string count statistics](#LanguageLiteralCountStatistics) (c)<br />[ASCII control character count statistics](#AsciiControlCharacterCountStatistics) (c)<br />[Datatype count statistics](#DatatypeCountStatistics) (c)<br />[IRI count statistics](#IriCountStatistics) (c)<br />[Subject count statistics](#SubjectCountStatistics) (c)<br />[Blank node count statistics](#BlankNodeCountStatistics) (c)<br />[Quoted triple count statistics](#QuotedTripleCountStatistics) (c)<br />
+Sub-classes |[Statement count statistics](#StatementCountStatistics) (c)<br />[Language string count statistics](#LanguageLiteralCountStatistics) (c)<br />[Datatype literal count statistics](#DatatypeLiteralCountStatistics) (c)<br />[Graph count statistics](#GraphCountStatistics) (c)<br />[IRI count statistics](#IriCountStatistics) (c)<br />[Datatype count statistics](#DatatypeCountStatistics) (c)<br />[Blank node count statistics](#BlankNodeCountStatistics) (c)<br />[Subject count statistics](#SubjectCountStatistics) (c)<br />[ASCII control character count statistics](#AsciiControlCharacterCountStatistics) (c)<br />[Bytes per triple (byte density) statistics](#ByteDensityStatistics) (c)<br />[Simple literal count statistics](#SimpleLiteralCountStatistics) (c)<br />[Literal count statistics](#LiteralCountStatistics) (c)<br />[Quoted triple count statistics](#QuotedTripleCountStatistics) (c)<br />[Predicate count statistics](#PredicateCountStatistics) (c)<br />[Object count statistics](#ObjectCountStatistics) (c)<br />
 In domain of |[Statistical property](#statisticalProperty) (dp)<br />
 In range of |[Has statistics](#hasStatistics) (op)<br />
 
@@ -301,7 +301,7 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#StreamElementSplit`
 Description | Describes how was the stream split into individual elements.
-Sub-classes |[Stream elements split by statement count](#StatementCountStreamElementSplit) (c)<br />[Stream elements split by topic](#TopicStreamElementSplit) (c)<br />[Stream elements split by time](#TimeStreamElementSplit) (c)<br />
+Sub-classes |[Stream elements split by time](#TimeStreamElementSplit) (c)<br />[Stream elements split by statement count](#StatementCountStreamElementSplit) (c)<br />[Stream elements split by topic](#TopicStreamElementSplit) (c)<br />
 In range of |[Has stream element split](#hasStreamElementSplit) (op)<br />
 
 ### Subject count statistics <a name="SubjectCountStatistics"></a>
@@ -324,7 +324,7 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#Task`
 Description | Class for specific benchmark tasks (e.g., end-to-end streaming latency). Each task belongs to one benchmark category (rb:Category).
-Super-classes |[Member of a benchmark category](#CategoryMember) (c)<br />[irao:Methodology](http://ontology.ethereal.cz/irao/Methodology) (c)<br />
+Super-classes |[irao:Methodology](http://ontology.ethereal.cz/irao/Methodology) (c)<br />[Member of a benchmark category](#CategoryMember) (c)<br />
 In range of |[Uses benchmark task](#usesTask) (op)<br />[Has benchmark task](#hasTask) (op)<br />
 
 ### Stream elements split by time <a name="TimeStreamElementSplit"></a>
@@ -669,7 +669,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#maximum`
 Description | Maximum value of a distribution
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />
 
 ### Mean <a name="mean"></a>
 Property | Value
@@ -685,7 +685,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#minimum`
 Description | Minimum value of a distribution
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />
 
 ### Standard deviation <a name="standardDeviation"></a>
 Property | Value
@@ -708,7 +708,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#sum`
 Description | Sum of all values in the distribution. In statistics about counts, this corresponds to the total number of given elements in the dataset.
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />
 
 ### Unique count <a name="uniqueCount"></a>
 Property | Value
