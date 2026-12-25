@@ -17,6 +17,9 @@
     },
     "hasPart": [
         {
+            "@id": "https://w3id.org/riverbench/datasets/lod-katrina/dev"
+        },
+        {
             "@id": "https://w3id.org/riverbench/datasets/dbpedia-live/dev"
         },
         {
