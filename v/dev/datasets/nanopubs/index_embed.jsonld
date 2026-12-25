@@ -30,21 +30,6 @@
     },
     "creator": [
         {
-            "@id": "_:b44",
-            "@type": "Person",
-            "name": "Authors of the included nanopublications (cited within the dataset)"
-        },
-        {
-            "@id": "_:b16",
-            "@type": "Person",
-            "alternateName": "Ostrzyciel",
-            "name": "Piotr Sowiński",
-            "sameAs": [
-                "https://orcid.org/0000-0002-2543-9461",
-                "https://github.com/Ostrzyciel"
-            ]
-        },
-        {
             "@id": "_:b45",
             "@type": "Person",
             "description": {
@@ -53,10 +38,25 @@
             },
             "name": "Tobias Kuhn",
             "sameAs": "https://orcid.org/0000-0002-1267-0234"
+        },
+        {
+            "@id": "_:b17",
+            "@type": "Person",
+            "name": "Authors of the included nanopublications (cited within the dataset)"
+        },
+        {
+            "@id": "_:b46",
+            "@type": "Person",
+            "alternateName": "Ostrzyciel",
+            "name": "Piotr Sowiński",
+            "sameAs": [
+                "https://orcid.org/0000-0002-2543-9461",
+                "https://github.com/Ostrzyciel"
+            ]
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
@@ -99,21 +99,6 @@
             "identifier": "stream-full"
         },
         {
-            "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev#jelly-full",
-            "@type": [
-                "https://w3id.org/riverbench/schema/metadata#Distribution",
-                "DataDownload"
-            ],
-            "alternateName": "Full Jelly distribution",
-            "contentSize": {
-                "@value": "1178031716",
-                "@type": "http://www.w3.org/2001/XMLSchema#long"
-            },
-            "contentUrl": "https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_full.jelly.gz",
-            "encodingFormat": "application/x-jelly-rdf",
-            "identifier": "jelly-full"
-        },
-        {
             "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev#stream-1m",
             "@type": [
                 "DataDownload",
@@ -129,19 +114,19 @@
             "identifier": "stream-1m"
         },
         {
-            "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev#jelly12-100k",
+            "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev#jelly-full",
             "@type": [
-                "DataDownload",
-                "https://w3id.org/riverbench/schema/metadata#Distribution"
+                "https://w3id.org/riverbench/schema/metadata#Distribution",
+                "DataDownload"
             ],
-            "alternateName": "100K elements Jelly-RDF 1.2 distribution",
+            "alternateName": "Full Jelly distribution",
             "contentSize": {
-                "@value": "20360635",
+                "@value": "1178031716",
                 "@type": "http://www.w3.org/2001/XMLSchema#long"
             },
-            "contentUrl": "https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_100K.2.jelly.gz",
+            "contentUrl": "https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_full.jelly.gz",
             "encodingFormat": "application/x-jelly-rdf",
-            "identifier": "jelly12-100k"
+            "identifier": "jelly-full"
         },
         {
             "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev#jelly12-full",
@@ -157,6 +142,21 @@
             "contentUrl": "https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_full.2.jelly.gz",
             "encodingFormat": "application/x-jelly-rdf",
             "identifier": "jelly12-full"
+        },
+        {
+            "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev#jelly12-100k",
+            "@type": [
+                "DataDownload",
+                "https://w3id.org/riverbench/schema/metadata#Distribution"
+            ],
+            "alternateName": "100K elements Jelly-RDF 1.2 distribution",
+            "contentSize": {
+                "@value": "20360635",
+                "@type": "http://www.w3.org/2001/XMLSchema#long"
+            },
+            "contentUrl": "https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_100K.2.jelly.gz",
+            "encodingFormat": "application/x-jelly-rdf",
+            "identifier": "jelly12-100k"
         },
         {
             "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev#jelly-100k",
