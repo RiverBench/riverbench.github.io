@@ -15,9 +15,14 @@
         "@language": "en",
         "@value": "Streaming named graphs (with RDF 1.2)"
     },
-    "hasPart": {
-        "@id": "https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev"
-    },
+    "hasPart": [
+        {
+            "@id": "https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev"
+        },
+        {
+            "@id": "https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev"
+        }
+    ],
     "identifier": "stream-named-graphs-rdf12",
     "includedInDataCatalog": {
         "@id": "https://w3id.org/riverbench/"

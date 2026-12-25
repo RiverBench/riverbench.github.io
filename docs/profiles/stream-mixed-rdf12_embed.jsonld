@@ -35,6 +35,9 @@
             "@id": "https://w3id.org/riverbench/datasets/openaire-lod/dev"
         },
         {
+            "@id": "https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev"
+        },
+        {
             "@id": "https://w3id.org/riverbench/datasets/linked-spending/dev"
         },
         {
@@ -45,6 +48,9 @@
         },
         {
             "@id": "https://w3id.org/riverbench/datasets/citypulse-traffic/dev"
+        },
+        {
+            "@id": "https://w3id.org/riverbench/datasets/lod-katrina/dev"
         },
         {
             "@id": "https://w3id.org/riverbench/datasets/osm2rdf-denmark/dev"
