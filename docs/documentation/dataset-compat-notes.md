@@ -28,13 +28,22 @@ In the [metadata](metadata.md), the `#!turtle rb:AsciiControlCharacterCountStati
 
 ### RDF/XML 1.2
 
-Although RiverBench does not support RDF 1.2 (as it is not finalized yet), it is worth mentioning that [RDF/XML 1.2](https://www.w3.org/TR/rdf12-xml/) will upgrade to [XML 1.1](https://www.w3.org/TR/xml11), which added support for escaping the aforementioned characters, except for `0x00`. This means that RDF/XML 1.2 will still technically not be able to represent all RDF literals, but at least the range of incompatible characters will be much smaller.
+[RDF/XML 1.2](https://www.w3.org/TR/rdf12-xml/) will upgrade to [XML 1.1](https://www.w3.org/TR/xml11), which added support for escaping the aforementioned characters, except for `0x00`. This means that RDF/XML 1.2 will still technically not be able to represent all RDF literals, but at least the range of incompatible characters will be much smaller.
 
-## RDF-star
+## RDF 1.2
 
-RiverBench also includes datasets that use [RDF-star](https://www.w3.org/2021/12/rdf-star.html), an unofficial extension of RDF 1.1. To determine conformance, RiverBench uses the [RDF-star Final Community Group Report 17 December 2021](https://www.w3.org/2021/12/rdf-star.html) as the reference document. Datasets using RDF-star are marked as such in the metadata and documentation, and are present only in `*-rdfstar` benchmark profiles.
+RiverBench also includes datasets that use [RDF 1.2](https://www.w3.org/TR/rdf12-concepts/) triple terms. RDF 1.2 is not a final W3C Recommendation yet, so some details may still change. Datasets using triple terms are marked as such in the metadata and documentation, and are present only in `*-rdf12` benchmark profiles. These profiles also include all matching RDF 1.1 datasets, because RDF 1.2 is a superset of RDF 1.1.
 
-It is expected that the functionalities of RDF-star will be integrated into RDF 1.2, and that the current RDF-star-enabled datasets of RiverBench will be fully compatible with the new standard. This, however, depends on the final form of RDF 1.2.
+Before version 3.0.0, RiverBench used [RDF-star](https://www.w3.org/2021/12/rdf-star.html) instead, and the profiles were named `*-rdfstar`. RDF 1.2 is not fully compatible with RDF-star: triple terms can only be used in the object position. Quoted triples in the subject position were converted to [reifiers](https://www.w3.org/TR/rdf12-concepts/#section-triple-terms-reification), which means that the converted datasets have more statements than before. For example:
+
+```turtle
+# RDF-star
+<< :s :p :o >> :since 2009 .
+
+# RDF 1.2
+_:r rdf:reifies <<( :s :p :o )>> .
+_:r :since 2009 .
+```
 
 ## Other non-standard RDF features
 

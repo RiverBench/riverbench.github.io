@@ -6,17 +6,28 @@ This page lists all stable releases of RiverBench. You can switch between releas
 
 See also: [versioning and releases documentation](documentation/versioning.md).
 
-## RiverBench 2.2.0
+## RiverBench 3.0.0
 
 **Not released yet**
 
-...
+Major release which moved RiverBench from RDF-star to RDF 1.2, and changed the format of the flat distributions. Two new datasets were added.
 
+- Breaking changes:
+    - Replaced RDF-star with RDF 1.2. The `yago-annotated-facts` dataset now uses RDF 1.2 triple terms and reifiers, which about doubles its number of statements. See the [compatibility notes](documentation/dataset-compat-notes.md#rdf-12). ([#144](https://github.com/RiverBench/RiverBench/issues/144))
+    - Renamed the `*-rdfstar` profiles to `*-rdf12`.
+    - Replaced the `rb:conformsToRdfStarDraft_20211217` and `rb:usesRdfStar` metadata properties with `rb:conformsToRdf12` and `rb:usesTripleTerms`.
+    - Flat distributions now use the [RDF Message Log](https://w3c-cg.github.io/rsp/spec/messages#rdf-message-logs-serialization) format, which adds `VERSION` and `MESSAGE` lines to N-Triples and N-Quads. Parsers that do not support it may fail on these lines. See the [release format documentation](documentation/dataset-release-format.md#flat-distributions).
 - Notable changes:
-    - Updated the CI worker to Apache Jena 5, which came with minor changes to the dataset distribution format. ([#120](https://github.com/RiverBench/RiverBench/issues/120))
+    - Added Jelly-RDF 1.2 distributions (`.2.jelly.gz`) to all datasets. The Jelly-RDF 1.1 distributions are still available.
+    - Updated the CI worker to Apache Jena 6, which came with minor changes to the dataset distribution format. ([#120](https://github.com/RiverBench/RiverBench/issues/120))
     - Introduced dataset distribution stability guarantees. ([#120](https://github.com/RiverBench/RiverBench/issues/120))
     - Changed the datatypes of some statistical properties in the metadata from `xsd:integer` and `xsd:decimal` to `xsd:long` and `xsd:double`. ([#134](https://github.com/RiverBench/RiverBench/issues/134))
-
+    - Added new dataset statistics: datatypes and bytes per statement. ([#83](https://github.com/RiverBench/RiverBench/issues/83), [#122](https://github.com/RiverBench/RiverBench/issues/122))
+    - Deprecated `rb:hasVersion` in favor of `dcat:version`, and added links to previous versions in the metadata. ([#123](https://github.com/RiverBench/RiverBench/issues/123), [#30](https://github.com/RiverBench/RiverBench/issues/30))
+    - Benchmark results are now fetched from the new nanopublication query and registry services. ([#162](https://github.com/RiverBench/RiverBench/issues/162))
+- Datasets:
+    - Added two new datasets: `officegraph` and `osm2rdf-denmark`. ([#149](https://github.com/RiverBench/RiverBench/issues/149), [#154](https://github.com/RiverBench/RiverBench/issues/154))
+    - Created a new MAJOR release of `yago-annotated-facts` and a new MINOR release of the remaining existing datasets.
 
 ## [RiverBench 2.1.0](https://w3id.org/riverbench/v/2.1.0)
 
