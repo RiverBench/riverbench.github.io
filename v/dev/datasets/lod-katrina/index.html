@@ -109,21 +109,21 @@
         {
             "@id": "_:b67",
             "@type": "Person",
-            "name": "MesoWest, a project within the Department of Meterology at the University of Utah"
-        },
-        {
-            "@id": "_:b68",
-            "@type": "Person",
             "alternateName": "Ostrzyciel",
             "name": "Piotr Sowiński",
             "sameAs": [
                 "https://orcid.org/0000-0002-2543-9461",
                 "https://github.com/Ostrzyciel"
             ]
+        },
+        {
+            "@id": "_:b68",
+            "@type": "Person",
+            "name": "MesoWest, a project within the Department of Meterology at the University of Utah"
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
@@ -4793,7 +4793,7 @@
 </ul>
 </li>
 <li><strong><abbr title="Date of formal issuance of the resource.">Date Issued</abbr></strong>: 2023-05-01</li>
-<li><strong><abbr title="Date on which the resource was changed.">Date Modified</abbr></strong>: 2026-10-22</li>
+<li><strong><abbr title="Date on which the resource was changed.">Date Modified</abbr></strong>: 2026-12-25</li>
 <li><strong><abbr title="A Web page that can be navigated to in a Web browser to gain access to the catalog, a dataset, its distributions and/or additional information.">Landing page</abbr></strong>: <a href="https://w3id.org/riverbench/datasets/lod-katrina/dev">lod-katrina (dev)</a></li>
 </ul>
 </div>
@@ -4831,10 +4831,10 @@
 </li>
 <li><strong><abbr title="A vocabulary that is used in the dataset.">Uses vocabulary</abbr></strong>: <a href="http://knoesis.wright.edu/ssw/ont/sensor-observation.owl">http://knoesis.wright.edu/ssw/ont/sensor-observation.owl</a></li>
 <li><strong><abbr title="Whether the dataset is RDF 1.1-compliant, i.e., does not use any non-standard features, like generalized triples.">Conforms to W3C RDF 1.1 specification</abbr></strong>: yes</li>
-<li><strong><abbr title="Whether the dataset is RDF-star compliant, i.e., does not use any non-standard features. Note that all standard RDF 1.1 datasets also qualify, as RDF-star is a superset of RDF 1.1.">Conforms to W3C RDF-star draft specification as of December 17, 2021</abbr></strong>: yes</li>
+<li><strong><abbr title="Whether the dataset is RDF 1.2-compliant, i.e., does not use any non-standard features, like generalized triples. Note that all standard RDF 1.1 datasets also qualify, as RDF 1.2 is a superset of RDF 1.1.">Conforms to W3C RDF 1.2 specification</abbr></strong>: yes</li>
 <li><strong><abbr title="Whether the dataset uses the non-standard generalized triples feature">Uses generalized triples</abbr></strong>: no</li>
 <li><strong><abbr title="Whether the dataset uses the non-standard generalized datasets feature. A 'dataset' here is used in the same meaning as in the RDF 1.1 specification.">Uses generalized RDF datasets</abbr></strong>: no</li>
-<li><strong><abbr title="Whether the dataset uses RDF-star features.">Uses RDF-star</abbr></strong>: no</li>
+<li><strong><abbr title="Whether the dataset uses RDF 1.2 triple terms (including reified triples and annotations).">Uses triple terms</abbr></strong>: no</li>
 </ul>
 <h2 id="distributions">Distributions</h2>
 <h3 id="download-links">Download links</h3>
@@ -4976,7 +4976,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_full.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
 <li><abbr title="A full distribution, including all data in the dataset.">Full distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#fullDistribution">rb:fullDistribution</a>)</li>
-<li><abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
 </ul>
 </li>
 <li><strong><abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr></strong>: <ul>
@@ -5023,7 +5023,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_full.2.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
 <li><abbr title="A full distribution, including all data in the dataset.">Full distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#fullDistribution">rb:fullDistribution</a>)</li>
-<li><a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">metadata (dev)</a></li>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">rb:jelly12Distribution</a>)</li>
 </ul>
 </li>
 <li><strong><abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr></strong>: <ul>
@@ -5146,7 +5146,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr></strong>: <code>jelly-1m</code></li>
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_1M.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
-<li><abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
 <li><abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#partialDistribution">rb:partialDistribution</a>)</li>
 </ul>
 </li>
@@ -5193,8 +5193,8 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr></strong>: <code>jelly12-1m</code></li>
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_1M.2.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">rb:jelly12Distribution</a>)</li>
 <li><abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#partialDistribution">rb:partialDistribution</a>)</li>
-<li><a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">metadata (dev)</a></li>
 </ul>
 </li>
 <li><strong><abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr></strong>: <ul>
@@ -5317,7 +5317,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr></strong>: <code>jelly-100k</code></li>
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_100K.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
-<li><abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
 <li><abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#partialDistribution">rb:partialDistribution</a>)</li>
 </ul>
 </li>
@@ -5364,8 +5364,8 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr></strong>: <code>jelly12-100k</code></li>
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_100K.2.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">rb:jelly12Distribution</a>)</li>
 <li><abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#partialDistribution">rb:partialDistribution</a>)</li>
-<li><a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">metadata (dev)</a></li>
 </ul>
 </li>
 <li><strong><abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr></strong>: <ul>
@@ -5488,7 +5488,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr></strong>: <code>jelly-10k</code></li>
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_10K.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
-<li><abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jellyDistribution">rb:jellyDistribution</a>)</li>
 <li><abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#partialDistribution">rb:partialDistribution</a>)</li>
 </ul>
 </li>
@@ -5535,8 +5535,8 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <li><strong><abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr></strong>: <code>jelly12-10k</code></li>
 <li><strong><abbr title="Canonical file name of this distribution">Has file name</abbr></strong>: <code>jelly_10K.2.jelly.gz</code></li>
 <li><strong><abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr></strong>: <ul>
+<li><abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">rb:jelly12Distribution</a>)</li>
 <li><abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> (<a href="https://w3id.org/riverbench/schema/metadata#partialDistribution">rb:partialDistribution</a>)</li>
-<li><a href="https://w3id.org/riverbench/schema/metadata#jelly12Distribution">metadata (dev)</a></li>
 </ul>
 </li>
 <li><strong><abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr></strong>: <ul>
@@ -5667,7 +5667,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <td style="text-align: right;">0</td>
 </tr>
 <tr>
-<td><strong><abbr title="Statistics about the number of quoted triples in the dataset.">Quoted triples</abbr></strong></td>
+<td><strong><abbr title="Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.">Quoted triples</abbr></strong></td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;"><em>N/A</em></td>
 <td style="text-align: right;">0.00</td>
@@ -5821,7 +5821,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <td style="text-align: right;">0</td>
 </tr>
 <tr>
-<td><strong><abbr title="Statistics about the number of quoted triples in the dataset.">Quoted triples</abbr></strong></td>
+<td><strong><abbr title="Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.">Quoted triples</abbr></strong></td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;"><em>N/A</em></td>
 <td style="text-align: right;">0.00</td>
@@ -5975,7 +5975,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <td style="text-align: right;">0</td>
 </tr>
 <tr>
-<td><strong><abbr title="Statistics about the number of quoted triples in the dataset.">Quoted triples</abbr></strong></td>
+<td><strong><abbr title="Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.">Quoted triples</abbr></strong></td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;"><em>N/A</em></td>
 <td style="text-align: right;">0.00</td>
@@ -6129,7 +6129,7 @@ See the <a href="../../documentation/dataset-release-format/">documentation</a> 
 <td style="text-align: right;">0</td>
 </tr>
 <tr>
-<td><strong><abbr title="Statistics about the number of quoted triples in the dataset.">Quoted triples</abbr></strong></td>
+<td><strong><abbr title="Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.">Quoted triples</abbr></strong></td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;"><em>N/A</em></td>
 <td style="text-align: right;">0.00</td>
