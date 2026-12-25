@@ -15,10 +15,10 @@
             "@id": "http://eurovoc.europa.eu/326"
         },
         {
-            "@id": "http://eurovoc.europa.eu/c_5ea6e5c4"
+            "@id": "http://eurovoc.europa.eu/1366"
         },
         {
-            "@id": "http://eurovoc.europa.eu/1366"
+            "@id": "http://eurovoc.europa.eu/c_5ea6e5c4"
         },
         {
             "@id": "http://eurovoc.europa.eu/2023"
@@ -57,7 +57,7 @@
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
