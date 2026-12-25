@@ -3448,10 +3448,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#riverbench-220" class="md-nav__link">
+  <a href="#riverbench-300" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RiverBench 2.2.0
+        RiverBench 3.0.0
       
     </span>
   </a>
@@ -3537,10 +3537,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#riverbench-220" class="md-nav__link">
+  <a href="#riverbench-300" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RiverBench 2.2.0
+        RiverBench 3.0.0
       
     </span>
   </a>
@@ -3625,14 +3625,30 @@
 <h1 id="release-notes">Release notes</h1>
 <p>This page lists all stable releases of RiverBench. You can switch between releases using the version selector in the top navigation bar. If you are looking for the development version of the documentation (which can be edited), click <a href="https://w3id.org/riverbench/">here</a>.</p>
 <p>See also: <a href="../documentation/versioning/">versioning and releases documentation</a>.</p>
-<h2 id="riverbench-220">RiverBench 2.2.0</h2>
+<h2 id="riverbench-300">RiverBench 3.0.0</h2>
 <p><strong>Not released yet</strong></p>
-<p>...</p>
+<p>Major release which moved RiverBench from RDF-star to RDF 1.2, and changed the format of the flat distributions. Two new datasets were added.</p>
 <ul>
+<li>Breaking changes:<ul>
+<li>Replaced RDF-star with RDF 1.2. The <code>yago-annotated-facts</code> dataset now uses RDF 1.2 triple terms and reifiers, which about doubles its number of statements. See the <a href="../documentation/dataset-compat-notes/#rdf-12">compatibility notes</a>. (<a href="https://github.com/RiverBench/RiverBench/issues/144">#144</a>)</li>
+<li>Renamed the <code>*-rdfstar</code> profiles to <code>*-rdf12</code>.</li>
+<li>Replaced the <code>rb:conformsToRdfStarDraft_20211217</code> and <code>rb:usesRdfStar</code> metadata properties with <code>rb:conformsToRdf12</code> and <code>rb:usesTripleTerms</code>.</li>
+<li>Flat distributions now use the <a href="https://w3c-cg.github.io/rsp/spec/messages#rdf-message-logs-serialization">RDF Message Log</a> format, which adds <code>VERSION</code> and <code>MESSAGE</code> lines to N-Triples and N-Quads. Parsers that do not support it may fail on these lines. See the <a href="../documentation/dataset-release-format/#flat-distributions">release format documentation</a>.</li>
+</ul>
+</li>
 <li>Notable changes:<ul>
-<li>Updated the CI worker to Apache Jena 5, which came with minor changes to the dataset distribution format. (<a href="https://github.com/RiverBench/RiverBench/issues/120">#120</a>)</li>
+<li>Added Jelly-RDF 1.2 distributions (<code>.2.jelly.gz</code>) to all datasets. The Jelly-RDF 1.1 distributions are still available.</li>
+<li>Updated the CI worker to Apache Jena 6, which came with minor changes to the dataset distribution format. (<a href="https://github.com/RiverBench/RiverBench/issues/120">#120</a>)</li>
 <li>Introduced dataset distribution stability guarantees. (<a href="https://github.com/RiverBench/RiverBench/issues/120">#120</a>)</li>
 <li>Changed the datatypes of some statistical properties in the metadata from <code>xsd:integer</code> and <code>xsd:decimal</code> to <code>xsd:long</code> and <code>xsd:double</code>. (<a href="https://github.com/RiverBench/RiverBench/issues/134">#134</a>)</li>
+<li>Added new dataset statistics: datatypes and bytes per statement. (<a href="https://github.com/RiverBench/RiverBench/issues/83">#83</a>, <a href="https://github.com/RiverBench/RiverBench/issues/122">#122</a>)</li>
+<li>Deprecated <code>rb:hasVersion</code> in favor of <code>dcat:version</code>, and added links to previous versions in the metadata. (<a href="https://github.com/RiverBench/RiverBench/issues/123">#123</a>, <a href="https://github.com/RiverBench/RiverBench/issues/30">#30</a>)</li>
+<li>Benchmark results are now fetched from the new nanopublication query and registry services. (<a href="https://github.com/RiverBench/RiverBench/issues/162">#162</a>)</li>
+</ul>
+</li>
+<li>Datasets:<ul>
+<li>Added two new datasets: <code>officegraph</code> and <code>osm2rdf-denmark</code>. (<a href="https://github.com/RiverBench/RiverBench/issues/149">#149</a>, <a href="https://github.com/RiverBench/RiverBench/issues/154">#154</a>)</li>
+<li>Created a new MAJOR release of <code>yago-annotated-facts</code> and a new MINOR release of the remaining existing datasets.</li>
 </ul>
 </li>
 </ul>

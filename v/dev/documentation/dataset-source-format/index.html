@@ -3731,7 +3731,7 @@
 <p>You should see a list of files in the archive, in lexicographic order.</p>
 <h3 id="rdf-dataset-stream-format">RDF dataset stream format</h3>
 <p>This format corresponds to the <strong><a href="https://w3id.org/stax/dev/taxonomy#rdf-dataset-stream">RDF dataset stream</a></strong>, <strong><a href="https://w3id.org/stax/dev/taxonomy#rdf-named-graph-stream">RDF named graph stream</a></strong>, and <strong><a href="https://w3id.org/stax/dev/taxonomy#timestamped-rdf-named-graph-stream">timestamped RDF named graph stream</a></strong> stream types from <a href="https://w3id.org/stax/dev/taxonomy/">RDF-STaX</a>.</p>
-<p>In the dataset stream format, every stream element is an RDF dataset, and every RDF dataset corresponds to exactly one file. The files must be in the RDF 1.1 TriG format, or in the TriG-star format, if the dataset uses RDF-star. The extensions of the files must be <code>.trig</code>. The files must be encoded in UTF-8.</p>
+<p>In the dataset stream format, every stream element is an RDF dataset, and every RDF dataset corresponds to exactly one file. The files must be in the RDF 1.1 TriG format, or in the <a href="https://www.w3.org/TR/rdf12-trig/">RDF 1.2 TriG</a> format, if the dataset uses triple terms. The extensions of the files must be <code>.trig</code>. The files must be encoded in UTF-8.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The above format specification is meant to cover all valid <a href="https://www.w3.org/TR/rdf11-concepts/#dfn-rdf-dataset">RDF 1.1 datasets</a>. Because of this, a completely empty file is also a valid stream element.</p>
@@ -3740,7 +3740,7 @@
 <p><strong>Example RDF dataset stream:</strong> <a href="https://github.com/RiverBench/dataset-nanopubs">nanopubs</a></p>
 <h3 id="rdf-graph-stream-format">RDF graph stream format</h3>
 <p>This format corresponds to the <strong><a href="https://w3id.org/stax/dev/taxonomy#rdf-graph-stream">RDF graph stream</a></strong> and <strong><a href="https://w3id.org/stax/dev/taxonomy#rdf-subject-graph-stream">RDF subject graph stream</a></strong> stream types from <a href="https://w3id.org/stax/dev/taxonomy/">RDF-STaX</a>.</p>
-<p>In the graph stream format, every stream element is an unnamed (default) RDF graph, and every RDF graph corresponds to exactly one file. The files must be in the RDF 1.1 Turtle format, or in the Turtle-star format, if the dataset uses RDF-star. The extensions of the files must be <code>.ttl</code>. The files must be encoded in UTF-8.</p>
+<p>In the graph stream format, every stream element is an unnamed (default) RDF graph, and every RDF graph corresponds to exactly one file. The files must be in the RDF 1.1 Turtle format, or in the <a href="https://www.w3.org/TR/rdf12-turtle/">RDF 1.2 Turtle</a> format, if the dataset uses triple terms. The extensions of the files must be <code>.ttl</code>. The files must be encoded in UTF-8.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The above format specification is meant to cover all valid <a href="https://www.w3.org/TR/rdf11-concepts/#dfn-rdf-graph">RDF 1.1 graphs</a>. Because of this, a completely empty file is also a valid stream element.</p>

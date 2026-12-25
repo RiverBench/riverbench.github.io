@@ -555,10 +555,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rdf-star" class="md-nav__link">
+  <a href="#rdf-12" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RDF-star
+        RDF 1.2
       
     </span>
   </a>
@@ -3586,10 +3586,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rdf-star" class="md-nav__link">
+  <a href="#rdf-12" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RDF-star
+        RDF 1.2
       
     </span>
   </a>
@@ -3679,10 +3679,17 @@
 <p>In the <a href="../metadata/">metadata</a>, the <code class="language-turtle highlight"><span class="nn">rb</span><span class="p">:</span><span class="nt">AsciiControlCharacterCountStatistics</span></code> class is used to represent the number of ASCII control characters in the dataset. This count includes only the characters problematic for RDF/XML 1.1, as indicated above. These statistics are also displayed on the dataset pages (example from <a href="../../datasets/politiquices/"><code>politiquices</code></a>):</p>
 <p><img alt="ASCII control character statistics" src="../../assets/ascii_control_char_stats.png" /></p>
 <h3 id="rdfxml-12">RDF/XML 1.2</h3>
-<p>Although RiverBench does not support RDF 1.2 (as it is not finalized yet), it is worth mentioning that <a href="https://www.w3.org/TR/rdf12-xml/">RDF/XML 1.2</a> will upgrade to <a href="https://www.w3.org/TR/xml11">XML 1.1</a>, which added support for escaping the aforementioned characters, except for <code>0x00</code>. This means that RDF/XML 1.2 will still technically not be able to represent all RDF literals, but at least the range of incompatible characters will be much smaller.</p>
-<h2 id="rdf-star">RDF-star</h2>
-<p>RiverBench also includes datasets that use <a href="https://www.w3.org/2021/12/rdf-star.html">RDF-star</a>, an unofficial extension of RDF 1.1. To determine conformance, RiverBench uses the <a href="https://www.w3.org/2021/12/rdf-star.html">RDF-star Final Community Group Report 17 December 2021</a> as the reference document. Datasets using RDF-star are marked as such in the metadata and documentation, and are present only in <code>*-rdfstar</code> benchmark profiles.</p>
-<p>It is expected that the functionalities of RDF-star will be integrated into RDF 1.2, and that the current RDF-star-enabled datasets of RiverBench will be fully compatible with the new standard. This, however, depends on the final form of RDF 1.2.</p>
+<p><a href="https://www.w3.org/TR/rdf12-xml/">RDF/XML 1.2</a> will upgrade to <a href="https://www.w3.org/TR/xml11">XML 1.1</a>, which added support for escaping the aforementioned characters, except for <code>0x00</code>. This means that RDF/XML 1.2 will still technically not be able to represent all RDF literals, but at least the range of incompatible characters will be much smaller.</p>
+<h2 id="rdf-12">RDF 1.2</h2>
+<p>RiverBench also includes datasets that use <a href="https://www.w3.org/TR/rdf12-concepts/">RDF 1.2</a> triple terms. RDF 1.2 is not a final W3C Recommendation yet, so some details may still change. Datasets using triple terms are marked as such in the metadata and documentation, and are present only in <code>*-rdf12</code> benchmark profiles. These profiles also include all matching RDF 1.1 datasets, because RDF 1.2 is a superset of RDF 1.1.</p>
+<p>Before version 3.0.0, RiverBench used <a href="https://www.w3.org/2021/12/rdf-star.html">RDF-star</a> instead, and the profiles were named <code>*-rdfstar</code>. RDF 1.2 is not fully compatible with RDF-star: triple terms can only be used in the object position. Quoted triples in the subject position were converted to <a href="https://www.w3.org/TR/rdf12-concepts/#section-triple-terms-reification">reifiers</a>, which means that the converted datasets have more statements than before. For example:</p>
+<div class="language-turtle highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c"># RDF-star</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="err">&lt;&lt;</span> <span class="p">:</span><span class="nt">s</span> <span class="p">:</span><span class="nt">p</span> <span class="p">:</span><span class="nt">o</span> <span class="err">&gt;&gt;</span> <span class="p">:</span><span class="nt">since</span> <span class="mi">2009</span> <span class="p">.</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c"># RDF 1.2</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nn">_</span><span class="p">:</span><span class="nt">r</span> <span class="nn">rdf</span><span class="p">:</span><span class="nt">reifies</span> <span class="err">&lt;&lt;</span><span class="p">(</span> <span class="p">:</span><span class="nt">s</span> <span class="p">:</span><span class="nt">p</span> <span class="p">:</span><span class="nt">o</span> <span class="p">)</span><span class="err">&gt;&gt;</span> <span class="p">.</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="nn">_</span><span class="p">:</span><span class="nt">r</span> <span class="p">:</span><span class="nt">since</span> <span class="mi">2009</span> <span class="p">.</span>
+</span></code></pre></div>
 <h2 id="other-non-standard-rdf-features">Other non-standard RDF features</h2>
 <p>RiverBench welcomes datasets that extend RDF 1.1 in other ways, such as using generalized triples, or introducing something entirely new. In that case, such a dataset will be appropriately marked and placed in a separate <code>nonstandard</code> benchmark profile. When <a href="../creating-new-dataset/">submitting your dataset</a>, you will have the option to point out any non-standard features of your dataset.</p>
 <h2 id="package-stability-guarantees">Package stability guarantees</h2>
