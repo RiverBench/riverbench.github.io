@@ -18,14 +18,14 @@ jobs:
     concurrency:
       group: compile-docs-${{ github.ref }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           path: main
 
       - name: "Checkout the repository (stable)"
         if: ${{ github.event.client_payload.tag && github.event.client_payload.tag != 'dev' }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: stable
           path: stable
@@ -52,7 +52,7 @@ jobs:
       # *** the part about adding redirects ***
       - name: "Checkout the repository (gh-pages)"
         if: ${{ github.event.client_payload.tag && github.event.client_payload.tag != 'dev' }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: gh-pages
           path: gh-pages
@@ -65,7 +65,7 @@ jobs:
 
       - name: Commit changes to the gh-pages branch
         if: ${{ github.event.client_payload.tag && github.event.client_payload.tag != 'dev' }}
-        uses: EndBug/add-and-commit@v9
+        uses: EndBug/add-and-commit@v11
         with:
           cwd: ./gh-pages
           message: ${{ format('Update redirects stable release ({0})', github.event.client_payload.tag) }}
@@ -80,7 +80,7 @@ jobs:
         with:
           args: ci-worker nav-gen ./main ./main/mkdocs_2.yml
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
