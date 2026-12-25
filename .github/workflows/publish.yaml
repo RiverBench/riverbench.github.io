@@ -100,3 +100,14 @@ jobs:
           else
             mike deploy --push --update-aliases dev latest
           fi
+
+      - name: "Add redirects for links without a version"
+        run: |
+          cd main
+          git worktree add ../gh-pages-redirects gh-pages
+          python scripts/gen_redirects.py ../gh-pages-redirects
+          cd ../gh-pages-redirects
+          git add -A
+          git diff --cached --quiet || git commit -m "Add redirects for links without a version"
+          cd ../main
+          git push origin gh-pages
