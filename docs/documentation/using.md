@@ -16,7 +16,7 @@ RiverBench collects three types of resources:
 2. **Find a benchmark task** – see the [list of benchmark categories](../categories/index.md) and browse the available tasks. The task's description will explain how to set up the benchmark and measure the results. You will also find there the list of previously reported results for this task.
     - If someone has already reported the results for this task, they may have published their benchmark code, which may be useful. Check the task's "Results" subpage for more information.
 3. **Choose a profile** – within the same category as the task you've picked, you can choose any profile that fits your needs. For example, if you've selected the [`flat-rdf-store-loading`](../tasks/flat-rdf-store-loading/index.md) task, you can use any profile with a name starting with `flat-`, such as [`flat-triples`](../profiles/flat-triples.md).
-    - The profiles vary in the type of data they contain (e.g., triples vs quads) and their usage of RDF features (e.g., if they use RDF-star or not).
+    - The profiles vary in the type of data they contain (e.g., triples vs quads) and their usage of RDF features (e.g., if they use RDF 1.2 triple terms or not).
 4. **Download the datasets** – each profile page has a convenient list of download links for all datasets in that profile.
     - You can also view each [dataset's documentation](../datasets/index.md) to learn more about its origin, use cases, size, and other technical characteristics. You can also preview the dataset's contents.
     - The dataset's documentation page also includes useful statistics (e.g., number of subjects/predicates/objects, unique IRIs, etc.) that may be useful for analyzing and discussing your results.

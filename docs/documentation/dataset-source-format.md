@@ -95,7 +95,7 @@ You should see a list of files in the archive, in lexicographic order.
 
 This format corresponds to the **[RDF dataset stream](https://w3id.org/stax/dev/taxonomy#rdf-dataset-stream)**, **[RDF named graph stream](https://w3id.org/stax/dev/taxonomy#rdf-named-graph-stream)**, and **[timestamped RDF named graph stream](https://w3id.org/stax/dev/taxonomy#timestamped-rdf-named-graph-stream)** stream types from [RDF-STaX](https://w3id.org/stax/dev/taxonomy/).
 
-In the dataset stream format, every stream element is an RDF dataset, and every RDF dataset corresponds to exactly one file. The files must be in the RDF 1.1 TriG format, or in the TriG-star format, if the dataset uses RDF-star. The extensions of the files must be `.trig`. The files must be encoded in UTF-8.
+In the dataset stream format, every stream element is an RDF dataset, and every RDF dataset corresponds to exactly one file. The files must be in the RDF 1.1 TriG format, or in the [RDF 1.2 TriG](https://www.w3.org/TR/rdf12-trig/) format, if the dataset uses triple terms. The extensions of the files must be `.trig`. The files must be encoded in UTF-8.
 
 !!! note
 
@@ -109,7 +109,7 @@ In the dataset stream format, every stream element is an RDF dataset, and every 
 
 This format corresponds to the **[RDF graph stream](https://w3id.org/stax/dev/taxonomy#rdf-graph-stream)** and **[RDF subject graph stream](https://w3id.org/stax/dev/taxonomy#rdf-subject-graph-stream)** stream types from [RDF-STaX](https://w3id.org/stax/dev/taxonomy/).
 
-In the graph stream format, every stream element is an unnamed (default) RDF graph, and every RDF graph corresponds to exactly one file. The files must be in the RDF 1.1 Turtle format, or in the Turtle-star format, if the dataset uses RDF-star. The extensions of the files must be `.ttl`. The files must be encoded in UTF-8.
+In the graph stream format, every stream element is an unnamed (default) RDF graph, and every RDF graph corresponds to exactly one file. The files must be in the RDF 1.1 Turtle format, or in the [RDF 1.2 Turtle](https://www.w3.org/TR/rdf12-turtle/) format, if the dataset uses triple terms. The extensions of the files must be `.ttl`. The files must be encoded in UTF-8.
 
 !!! note
 
