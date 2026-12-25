@@ -9,6 +9,18 @@ plugins:
   - mike:
       deploy_prefix: v
       canonical_version: latest
+  # Profiles renamed in RiverBench 3.0.0
+  - redirects:
+      redirect_maps:
+        profiles/flat-mixed-rdfstar.md: profiles/flat-mixed-rdf12.md
+        profiles/flat-quads-rdfstar.md: profiles/flat-quads-rdf12.md
+        profiles/flat-triples-rdfstar.md: profiles/flat-triples-rdf12.md
+        profiles/stream-datasets-rdfstar.md: profiles/stream-datasets-rdf12.md
+        profiles/stream-graphs-rdfstar.md: profiles/stream-graphs-rdf12.md
+        profiles/stream-mixed-rdfstar.md: profiles/stream-mixed-rdf12.md
+        profiles/stream-named-graphs-rdfstar.md: profiles/stream-named-graphs-rdf12.md
+        profiles/stream-subject-graphs-rdfstar.md: profiles/stream-subject-graphs-rdf12.md
+        profiles/stream-ts-named-graphs-rdfstar.md: profiles/stream-ts-named-graphs-rdf12.md
 
 hooks:
   - hooks/fix_title.py
