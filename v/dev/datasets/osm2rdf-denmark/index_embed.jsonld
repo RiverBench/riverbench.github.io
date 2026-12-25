@@ -24,7 +24,7 @@
     },
     "creator": [
         {
-            "@id": "_:b71",
+            "@id": "_:b44",
             "@type": "Person",
             "description": {
                 "@language": "en",
@@ -33,34 +33,7 @@
             "name": "Hannah Bast"
         },
         {
-            "@id": "_:b2",
-            "@type": "Person",
-            "name": "OpenStreetMap & contributors",
-            "sameAs": [
-                "https://wiki.openstreetmap.org/wiki/Contributors#Denmark",
-                "https://www.openstreetmap.org/"
-            ]
-        },
-        {
-            "@id": "_:b54",
-            "@type": "Person",
-            "description": {
-                "@language": "en",
-                "@value": "Co-author of the osm2rdf tool - OpenStreetMap RDF converter"
-            },
-            "name": "Johannes Kalmbach"
-        },
-        {
-            "@id": "_:b19",
-            "@type": "Person",
-            "description": {
-                "@language": "en",
-                "@value": "Co-author of the osm2rdf tool - OpenStreetMap RDF converter"
-            },
-            "name": "Axel Lehmann"
-        },
-        {
-            "@id": "_:b59",
+            "@id": "_:b42",
             "@type": "Person",
             "description": {
                 "@language": "en",
@@ -69,7 +42,34 @@
             "name": "Patrick Brosi"
         },
         {
-            "@id": "_:b11",
+            "@id": "_:b27",
+            "@type": "Person",
+            "description": {
+                "@language": "en",
+                "@value": "Co-author of the osm2rdf tool - OpenStreetMap RDF converter"
+            },
+            "name": "Axel Lehmann"
+        },
+        {
+            "@id": "_:b76",
+            "@type": "Person",
+            "name": "OpenStreetMap & contributors",
+            "sameAs": [
+                "https://wiki.openstreetmap.org/wiki/Contributors#Denmark",
+                "https://www.openstreetmap.org/"
+            ]
+        },
+        {
+            "@id": "_:b58",
+            "@type": "Person",
+            "description": {
+                "@language": "en",
+                "@value": "Co-author of the osm2rdf tool - OpenStreetMap RDF converter"
+            },
+            "name": "Johannes Kalmbach"
+        },
+        {
+            "@id": "_:b26",
             "@type": "Person",
             "alternateName": "karol-nowinski",
             "name": "Karol Nowiński",
@@ -77,7 +77,7 @@
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
