@@ -32,6 +32,12 @@
         {
             "@id": "_:b37",
             "@type": "Person",
+            "name": "European Commission, Directorate-General for Communications Networks, Content and Technology",
+            "sameAs": "https://commission.europa.eu/index_en"
+        },
+        {
+            "@id": "_:b54",
+            "@type": "Person",
             "alternateName": "Ostrzyciel",
             "description": "Processing the dataset",
             "name": "Piotr Sowiński",
@@ -39,16 +45,10 @@
                 "https://orcid.org/0000-0002-2543-9461",
                 "https://github.com/Ostrzyciel"
             ]
-        },
-        {
-            "@id": "_:b54",
-            "@type": "Person",
-            "name": "European Commission, Directorate-General for Communications Networks, Content and Technology",
-            "sameAs": "https://commission.europa.eu/index_en"
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
