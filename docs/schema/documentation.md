@@ -1,4 +1,4 @@
-<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/schema/documentation/2.1.0 "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 2.1.0</abbr></div></div>
+<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/schema/documentation/2.2.0 "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 2.2.0</abbr></div></div>
 
 Markdown documentation created by [pyLODE](http://github.com/rdflib/pyLODE) 2.13.2 and [RiverBench CI worker](https://github.com/RiverBench/ci-worker).
 # RiverBench documentation ontology
@@ -14,18 +14,18 @@ Markdown documentation created by [pyLODE](http://github.com/rdflib/pyLODE) 2.13
 * **Issued**
     * 2023-05-05T00:00:00
 * **Version URI**
-    * [https://w3id.org/riverbench/schema/documentation/2.1.0](https://w3id.org/riverbench/schema/documentation/2.1.0)
+    * [https://w3id.org/riverbench/schema/documentation/2.2.0](https://w3id.org/riverbench/schema/documentation/2.2.0)
 * **Imports**
-    * [https://w3id.org/riverbench/schema/metadata/2.1.0](https://w3id.org/riverbench/schema/metadata/2.1.0)
+    * [https://w3id.org/riverbench/schema/metadata/2.2.0](https://w3id.org/riverbench/schema/metadata/2.2.0)
 * **License**
     * [https://spdx.org/licenses/CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0)
 
 
 !!! info
 
-    :fontawesome-solid-diagram-project: Download this ontology in RDF: **[Turtle](https://w3id.org/riverbench/schema/documentation/2.1.0.ttl)**, **[N-Triples](https://w3id.org/riverbench/schema/documentation/2.1.0.nt)**, **[RDF/XML](https://w3id.org/riverbench/schema/documentation/2.1.0.rdf)**, **[Jelly](https://w3id.org/riverbench/schema/documentation/2.1.0.jelly)**
+    :fontawesome-solid-diagram-project: Download this ontology in RDF: **[Turtle](https://w3id.org/riverbench/schema/documentation/2.2.0.ttl)**, **[N-Triples](https://w3id.org/riverbench/schema/documentation/2.2.0.nt)**, **[RDF/XML](https://w3id.org/riverbench/schema/documentation/2.2.0.rdf)**, **[Jelly](https://w3id.org/riverbench/schema/documentation/2.2.0.jelly)**, **[Jelly 1.2](https://w3id.org/riverbench/schema/documentation/2.2.0.2.jelly)**
     <br>:material-github: Source repository: **[schema](https://github.com/RiverBench/schema)**
-    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/schema/documentation/2.1.0`](https://w3id.org/riverbench/schema/documentation/2.1.0)
+    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/schema/documentation/2.2.0`](https://w3id.org/riverbench/schema/documentation/2.2.0)
 
 
 ### Description
@@ -52,7 +52,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/documentation#DocGroup`
 Description | Documentation group, corresponding to a heading in the generated document.
 In range of |[Has documentation group](#hasDocGroup) (ap)<br />
-Has members |[General information](#groupGeneralInfo)<br />[Distributions](#groupDistributions)<br />[Content](#groupContent)<br />[Technical metadata](#groupTechnicalMetadata)<br />
+Has members |[Technical metadata](#groupTechnicalMetadata)<br />[Content](#groupContent)<br />[Distributions](#groupDistributions)<br />[General information](#groupGeneralInfo)<br />
 
 
 ## Object Properties
@@ -62,6 +62,7 @@ Has members |[General information](#groupGeneralInfo)<br />[Distributions](#grou
 [vocabulary](#vocabulary),
 [dataset](#dataset),
 [In suite](#inCatalog),
+[previousVersion](#previousVersion),
 
 ### hasMeasuringSystem <a name="hasMeasuringSystem"></a>
 Property | Value
@@ -94,6 +95,11 @@ Property | Value
 --- | ---
 URI | `http://www.w3.org/ns/dcat#inCatalog`
 Description | Indicates the benchmark suite to which a dataset or profile belongs
+
+### previousVersion <a name="previousVersion"></a>
+Property | Value
+--- | ---
+URI | `http://www.w3.org/ns/dcat#previousVersion`
 
 
 ## Annotation Properties

@@ -1,4 +1,4 @@
-<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/schema/metadata/2.1.0 "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 2.1.0</abbr></div></div>
+<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/schema/metadata/2.2.0 "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 2.2.0</abbr></div></div>
 
 Markdown documentation created by [pyLODE](http://github.com/rdflib/pyLODE) 2.13.2 and [RiverBench CI worker](https://github.com/RiverBench/ci-worker).
 # RiverBench metadata ontology
@@ -15,7 +15,7 @@ Markdown documentation created by [pyLODE](http://github.com/rdflib/pyLODE) 2.13
 * **Issued**
     * 2023-05-05T00:00:00
 * **Version URI**
-    * [https://w3id.org/riverbench/schema/metadata/2.1.0](https://w3id.org/riverbench/schema/metadata/2.1.0)
+    * [https://w3id.org/riverbench/schema/metadata/2.2.0](https://w3id.org/riverbench/schema/metadata/2.2.0)
 * **Imports**
     * [http://www.w3.org/ns/dcat](http://www.w3.org/ns/dcat)
     * [https://w3id.org/stax/1.1.0/ontology](https://w3id.org/stax/1.1.0/ontology)
@@ -25,9 +25,9 @@ Markdown documentation created by [pyLODE](http://github.com/rdflib/pyLODE) 2.13
 
 !!! info
 
-    :fontawesome-solid-diagram-project: Download this ontology in RDF: **[Turtle](https://w3id.org/riverbench/schema/metadata/2.1.0.ttl)**, **[N-Triples](https://w3id.org/riverbench/schema/metadata/2.1.0.nt)**, **[RDF/XML](https://w3id.org/riverbench/schema/metadata/2.1.0.rdf)**, **[Jelly](https://w3id.org/riverbench/schema/metadata/2.1.0.jelly)**
+    :fontawesome-solid-diagram-project: Download this ontology in RDF: **[Turtle](https://w3id.org/riverbench/schema/metadata/2.2.0.ttl)**, **[N-Triples](https://w3id.org/riverbench/schema/metadata/2.2.0.nt)**, **[RDF/XML](https://w3id.org/riverbench/schema/metadata/2.2.0.rdf)**, **[Jelly](https://w3id.org/riverbench/schema/metadata/2.2.0.jelly)**, **[Jelly 1.2](https://w3id.org/riverbench/schema/metadata/2.2.0.2.jelly)**
     <br>:material-github: Source repository: **[schema](https://github.com/RiverBench/schema)**
-    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/schema/metadata/2.1.0`](https://w3id.org/riverbench/schema/metadata/2.1.0)
+    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/schema/metadata/2.2.0`](https://w3id.org/riverbench/schema/metadata/2.2.0)
 
 
 ### Description
@@ -51,10 +51,12 @@ Ontology for describing datasets and profiles in the RiverBench benchmark suite.
 * [ASCII control character count statistics](#AsciiControlCharacterCountStatistics)
 * [Benchmark protocol](#BenchmarkProtocol)
 * [Blank node count statistics](#BlankNodeCountStatistics)
+* [Bytes per triple (byte density) statistics](#ByteDensityStatistics)
 * [Benchmark category](#Category)
 * [Member of a benchmark category](#CategoryMember)
 * [Custom SHACL target](#CustomShaclTarget)
 * [RiverBench dataset](#Dataset)
+* [Datatype count statistics](#DatatypeCountStatistics)
 * [Datatype literal count statistics](#DatatypeLiteralCountStatistics)
 * [RiverBench dataset distribution](#Distribution)
 * [RiverBench distribution type](#DistributionType)
@@ -100,7 +102,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#BenchmarkProtocol`
 Description | The parameters of a performed benchmark (rb:PerformedBenchmark). Instances of this class specify the RiverBench profile, task, systems, and metrics that were used in the benchmark.
 Super-classes |[irao:Protocol](http://ontology.ethereal.cz/irao/Protocol) (c)<br />
-Restrictions |[Uses benchmark task](#usesTask) (op) **some** [Benchmark task](#Task) (c)<br />[Uses system under test](#usesSystemUnderTest) (op) **some** [System under test](#SystemUnderTest) (c)<br />[Uses metric](#usesMetric) (dp) **some** [xsd:string](http://www.w3.org/2001/XMLSchema#string) (c)<br />[Uses benchmark profile](#usesProfile) (op) **some** [Benchmark profile](#Profile) (c)<br />
+Restrictions |[Uses benchmark profile](#usesProfile) (op) **some** [Benchmark profile](#Profile) (c)<br />[Uses metric](#usesMetric) (dp) **some** [xsd:string](http://www.w3.org/2001/XMLSchema#string) (c)<br />[Uses benchmark task](#usesTask) (op) **some** [Benchmark task](#Task) (c)<br />[Uses system under test](#usesSystemUnderTest) (op) **some** [System under test](#SystemUnderTest) (c)<br />
 
 ### Blank node count statistics <a name="BlankNodeCountStatistics"></a>
 Property | Value
@@ -109,14 +111,21 @@ URI | `https://w3id.org/riverbench/schema/metadata#BlankNodeCountStatistics`
 Description | Statistics about the number of blank nodes in the dataset.
 Super-classes |[Statistics](#Statistics) (c)<br />
 
+### Bytes per triple (byte density) statistics <a name="ByteDensityStatistics"></a>
+Property | Value
+--- | ---
+URI | `https://w3id.org/riverbench/schema/metadata#ByteDensityStatistics`
+Description | Statistics about the number of bytes needed to encode a single statement in the N-Triples/N-Quads formats. One newline character is included for each statement.  This statistic can be used as a proxy to estimate how much "information" is in an average statement in the dataset when it is uncompressed.
+Super-classes |[Statistics](#Statistics) (c)<br />
+
 ### Benchmark category <a name="Category"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#Category`
 Description | Class for benchmark categories in RiverBench. A category groups tasks and profiles that are compatible with each other. Each task and profile in a category has a name prefixed with the name of the category (e.g., all tasks in the "stream" category start with "stream-").
 Super-classes |[dcat:Resource](http://www.w3.org/ns/dcat#Resource) (c)<br />
-In domain of |[Has benchmark task](#hasTask) (op)<br />[Has category member](#hasCategoryMember) (op)<br />[Has benchmark profile](#hasProfile) (op)<br />
-In range of |[In benchmark category](#inCategory) (fp)<br />[Has benchmark category](#hasCategory) (op)<br />
+In domain of |[Has benchmark task](#hasTask) (op)<br />[Has benchmark profile](#hasProfile) (op)<br />[Has category member](#hasCategoryMember) (op)<br />
+In range of |[Has benchmark category](#hasCategory) (op)<br />[In benchmark category](#inCategory) (fp)<br />
 
 ### Member of a benchmark category <a name="CategoryMember"></a>
 Property | Value
@@ -124,7 +133,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#CategoryMember`
 Description | Superclass for both profiles and tasks
 Super-classes |[dcat:Resource](http://www.w3.org/ns/dcat#Resource) (c)<br />
-Sub-classes |[Benchmark profile](#Profile) (c)<br />[Benchmark task](#Task) (c)<br />
+Sub-classes |[Benchmark task](#Task) (c)<br />[Benchmark profile](#Profile) (c)<br />
 In domain of |[In benchmark category](#inCategory) (fp)<br />
 In range of |[Has category member](#hasCategoryMember) (op)<br />
 
@@ -141,9 +150,16 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#Dataset`
 Description | A dataset in the RiverBench benchmark suite
-Super-classes |[dcat:Dataset](http://www.w3.org/ns/dcat#Dataset) (c)<br />[irao:Dataset](http://ontology.ethereal.cz/irao/Dataset) (c)<br />
+Super-classes |[irao:Dataset](http://ontology.ethereal.cz/irao/Dataset) (c)<br />[dcat:Dataset](http://www.w3.org/ns/dcat#Dataset) (c)<br />
 Restrictions |[https://w3id.org/stax/ontology#hasStreamTypeUsage](https://w3id.org/stax/ontology#hasStreamTypeUsage) **some** [https://w3id.org/stax/ontology#ConcreteRdfStreamType](https://w3id.org/stax/ontology#ConcreteRdfStreamType) (c)<br />
 In domain of |[Has stream element split](#hasStreamElementSplit) (op)<br />
+
+### Datatype count statistics <a name="DatatypeCountStatistics"></a>
+Property | Value
+--- | ---
+URI | `https://w3id.org/riverbench/schema/metadata#DatatypeCountStatistics`
+Description | Statistics about the count of datatypes (NOT datatype literals) in the dataset. This statistic does not include rdf:langString and xsd:string.
+Super-classes |[Statistics](#Statistics) (c)<br />
 
 ### Datatype literal count statistics <a name="DatatypeLiteralCountStatistics"></a>
 Property | Value
@@ -167,7 +183,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#DistributionType`
 Description | Type of dataset distribution, indicating the corresponding streaming task formulation.
 In range of |[Has distribution type](#hasDistributionType) (op)<br />
-Has members |[Flat distribution](#flatDistribution)<br />[Jelly distribution](#jellyDistribution)<br />[Stream distribution](#streamDistribution)<br />[Full distribution](#fullDistribution)<br />[Partial distribution](#partialDistribution)<br />
+Has members |[Full distribution](#fullDistribution)<br />[Partial distribution](#partialDistribution)<br />[Jelly distribution](#jellyDistribution)<br />[Flat distribution (RDF Messages)](#flatDistribution)<br />[Stream distribution](#streamDistribution)<br />[Jelly-RDF 1.2 distribution](#jelly12Distribution)<br />
 
 ### Graph count statistics <a name="GraphCountStatistics"></a>
 Property | Value
@@ -225,14 +241,14 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#Profile`
 Description | Benchmark profile grouping several datasets in RiverBench. Each profile belongs to one benchmark category (rb:Category).
 Super-classes |[Member of a benchmark category](#CategoryMember) (c)<br />[Dataset series](#DatasetSeries) (c)<br />
-In domain of |[Has distribution shape](#hasDistributionShape) (op)<br />[Has dataset shape](#hasDatasetShape) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />[Is superset of profile](#isSupersetOfProfile) (op)<br />
-In range of |[Uses benchmark profile](#usesProfile) (op)<br />[Has benchmark profile](#hasProfile) (op)<br />[Is superset of profile](#isSupersetOfProfile) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />
+In domain of |[Is superset of profile](#isSupersetOfProfile) (op)<br />[Has distribution shape](#hasDistributionShape) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />[Has dataset shape](#hasDatasetShape) (op)<br />
+In range of |[Is superset of profile](#isSupersetOfProfile) (op)<br />[Has benchmark profile](#hasProfile) (op)<br />[Uses benchmark profile](#usesProfile) (op)<br />[Is subset of profile](#isSubsetOfProfile) (op)<br />
 
 ### Quoted triple count statistics <a name="QuotedTripleCountStatistics"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#QuotedTripleCountStatistics`
-Description | Statistics about the number of quoted triples in the dataset.
+Description | Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.
 Super-classes |[Statistics](#Statistics) (c)<br />
 
 ### RiverBench suite <a name="RiverBench"></a>
@@ -269,7 +285,7 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#Statistics`
 Description | Class for statistics objects about distributions
-Sub-classes |[IRI count statistics](#IriCountStatistics) (c)<br />[Quoted triple count statistics](#QuotedTripleCountStatistics) (c)<br />[Object count statistics](#ObjectCountStatistics) (c)<br />[Simple literal count statistics](#SimpleLiteralCountStatistics) (c)<br />[Literal count statistics](#LiteralCountStatistics) (c)<br />[Predicate count statistics](#PredicateCountStatistics) (c)<br />[Blank node count statistics](#BlankNodeCountStatistics) (c)<br />[Subject count statistics](#SubjectCountStatistics) (c)<br />[ASCII control character count statistics](#AsciiControlCharacterCountStatistics) (c)<br />[Statement count statistics](#StatementCountStatistics) (c)<br />[Datatype literal count statistics](#DatatypeLiteralCountStatistics) (c)<br />[Graph count statistics](#GraphCountStatistics) (c)<br />[Language string count statistics](#LanguageLiteralCountStatistics) (c)<br />
+Sub-classes |[Statement count statistics](#StatementCountStatistics) (c)<br />[ASCII control character count statistics](#AsciiControlCharacterCountStatistics) (c)<br />[Predicate count statistics](#PredicateCountStatistics) (c)<br />[Object count statistics](#ObjectCountStatistics) (c)<br />[Blank node count statistics](#BlankNodeCountStatistics) (c)<br />[Literal count statistics](#LiteralCountStatistics) (c)<br />[Simple literal count statistics](#SimpleLiteralCountStatistics) (c)<br />[Quoted triple count statistics](#QuotedTripleCountStatistics) (c)<br />[Subject count statistics](#SubjectCountStatistics) (c)<br />[Bytes per triple (byte density) statistics](#ByteDensityStatistics) (c)<br />[Datatype count statistics](#DatatypeCountStatistics) (c)<br />[IRI count statistics](#IriCountStatistics) (c)<br />[Datatype literal count statistics](#DatatypeLiteralCountStatistics) (c)<br />[Graph count statistics](#GraphCountStatistics) (c)<br />[Language string count statistics](#LanguageLiteralCountStatistics) (c)<br />
 In domain of |[Statistical property](#statisticalProperty) (dp)<br />
 In range of |[Has statistics](#hasStatistics) (op)<br />
 
@@ -286,7 +302,7 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#StreamElementSplit`
 Description | Describes how was the stream split into individual elements.
-Sub-classes |[Stream elements split by statement count](#StatementCountStreamElementSplit) (c)<br />[Stream elements split by time](#TimeStreamElementSplit) (c)<br />[Stream elements split by topic](#TopicStreamElementSplit) (c)<br />
+Sub-classes |[Stream elements split by statement count](#StatementCountStreamElementSplit) (c)<br />[Stream elements split by topic](#TopicStreamElementSplit) (c)<br />[Stream elements split by time](#TimeStreamElementSplit) (c)<br />
 In range of |[Has stream element split](#hasStreamElementSplit) (op)<br />
 
 ### Subject count statistics <a name="SubjectCountStatistics"></a>
@@ -310,7 +326,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#Task`
 Description | Class for specific benchmark tasks (e.g., end-to-end streaming latency). Each task belongs to one benchmark category (rb:Category).
 Super-classes |[Member of a benchmark category](#CategoryMember) (c)<br />[irao:Methodology](http://ontology.ethereal.cz/irao/Methodology) (c)<br />
-In range of |[Uses benchmark task](#usesTask) (op)<br />[Has benchmark task](#hasTask) (op)<br />
+In range of |[Has benchmark task](#hasTask) (op)<br />[Uses benchmark task](#usesTask) (op)<br />
 
 ### Stream elements split by time <a name="TimeStreamElementSplit"></a>
 Property | Value
@@ -514,7 +530,7 @@ Range(s) |[Benchmark profile](#Profile) (c)<br />
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#targetCustom`
-Description | Custom SHACL-like node target used in RiverBench for datasets where SHACL does not provide adequate means for targeting them (e.g., for RDF-star).
+Description | Custom SHACL-like node target used in RiverBench for datasets where SHACL does not provide adequate means for targeting them (e.g., for RDF 1.2 triple terms).
 Domain(s) |[sh:NodeShape](http://www.w3.org/ns/shacl#NodeShape) (c)<br />
 Range(s) |[Custom SHACL target](#CustomShaclTarget) (c)<br />
 
@@ -547,7 +563,7 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#usesTask`
 Description | Indicates that the subject is using a specific RiverBench benchmark task.
-Super-properties |[Uses resource](#usesResource) (op)<br />[irao:hasMethodology](http://ontology.ethereal.cz/irao/hasMethodology)<br />
+Super-properties |[irao:hasMethodology](http://ontology.ethereal.cz/irao/hasMethodology)<br />[Uses resource](#usesResource) (op)<br />
 Range(s) |[Benchmark task](#Task) (c)<br />
 
 
@@ -565,23 +581,33 @@ Range(s) |[Benchmark category](#Category) (c)<br />
 
 
 ## Datatype Properties
+[version](#version),
 [Conformance property](#conformanceProperty),
 [Conforms to W3C RDF 1.1 specification](#conformsToRdf11),
-[Conforms to W3C RDF-star draft specification as of December 17, 2021](#conformsToRdfStarDraft_20211217),
+[Conforms to W3C RDF 1.2 specification](#conformsToRdf12),
+[Conforms to W3C RDF-star draft specification as of December 17, 2021 (deprecated)](#conformsToRdfStarDraft_20211217),
 [Has file name](#hasFileName),
 [Has stream element count](#hasStreamElementCount),
-[Has version](#hasVersion),
+[Has version (deprecated)](#hasVersion),
 [Maximum](#maximum),
 [Mean](#mean),
 [Minimum](#minimum),
 [Standard deviation](#standardDeviation),
 [Statistical property](#statisticalProperty),
 [Sum](#sum),
-[Unique count (estimated)](#uniqueCount),
+[Unique count](#uniqueCount),
+[Unique count lower bound estimate](#uniqueCountLowerBound),
+[Unique count upper bound estimate](#uniqueCountUpperBound),
 [Uses generalized RDF datasets](#usesGeneralizedRdfDatasets),
 [Uses generalized triples](#usesGeneralizedTriples),
 [Uses metric](#usesMetric),
-[Uses RDF-star](#usesRdfStar),
+[Uses RDF-star (deprecated)](#usesRdfStar),
+[Uses triple terms](#usesTripleTerms),
+
+### version <a name="version"></a>
+Property | Value
+--- | ---
+URI | `http://www.w3.org/ns/dcat#version`
 
 ### Conformance property <a name="conformanceProperty"></a>
 Property | Value
@@ -599,11 +625,19 @@ Description | Whether the dataset is RDF 1.1-compliant, i.e., does not use any n
 Super-properties |[Conformance property](#conformanceProperty) (dp)<br />
 Range(s) |[xsd:boolean](http://www.w3.org/2001/XMLSchema#boolean) (c)<br />
 
-### Conforms to W3C RDF-star draft specification as of December 17, 2021 <a name="conformsToRdfStarDraft_20211217"></a>
+### Conforms to W3C RDF 1.2 specification <a name="conformsToRdf12"></a>
+Property | Value
+--- | ---
+URI | `https://w3id.org/riverbench/schema/metadata#conformsToRdf12`
+Description | Whether the dataset is RDF 1.2-compliant, i.e., does not use any non-standard features, like generalized triples. Note that all standard RDF 1.1 datasets also qualify, as RDF 1.2 is a superset of RDF 1.1.
+Super-properties |[Conformance property](#conformanceProperty) (dp)<br />
+Range(s) |[xsd:boolean](http://www.w3.org/2001/XMLSchema#boolean) (c)<br />
+
+### Conforms to W3C RDF-star draft specification as of December 17, 2021 (deprecated) <a name="conformsToRdfStarDraft_20211217"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#conformsToRdfStarDraft_20211217`
-Description | Whether the dataset is RDF-star compliant, i.e., does not use any non-standard features. Note that all standard RDF 1.1 datasets also qualify, as RDF-star is a superset of RDF 1.1.
+Description | Whether the dataset is RDF-star compliant, i.e., does not use any non-standard features. Note that all standard RDF 1.1 datasets also qualify, as RDF-star is a superset of RDF 1.1. This property is deprecated since RiverBench schema release 2.2.0. Use rb:conformsToRdf12 instead.
 Super-properties |[Conformance property](#conformanceProperty) (dp)<br />
 Range(s) |[xsd:boolean](http://www.w3.org/2001/XMLSchema#boolean) (c)<br />
 
@@ -621,12 +655,13 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#hasStreamElementCount`
 Description | Number of elements in the stream
 Super-properties |[owl:topDataProperty](http://www.w3.org/2002/07/owl#topDataProperty)<br />
+Range(s) |[xsd:integer](http://www.w3.org/2001/XMLSchema#integer) (c)<br />
 
-### Has version <a name="hasVersion"></a>
+### Has version (deprecated) <a name="hasVersion"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#hasVersion`
-Description | Version tag of an artifact
+Description | Version tag of an artifact. This property is deprecated since RiverBench schema release 2.2.0 and will be removed in version 2.3.0. Use dcat:version instead.
 Range(s) |[xsd:string](http://www.w3.org/2001/XMLSchema#string) (c)<br />
 
 ### Maximum <a name="maximum"></a>
@@ -635,7 +670,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#maximum`
 Description | Maximum value of a distribution
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:decimal](http://www.w3.org/2001/XMLSchema#decimal) (c)<br />
+Range(s) |[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />
 
 ### Mean <a name="mean"></a>
 Property | Value
@@ -643,7 +678,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#mean`
 Description | Arithmetic mean of a distribution
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:decimal](http://www.w3.org/2001/XMLSchema#decimal) (c)<br />
+Range(s) |[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />
 
 ### Minimum <a name="minimum"></a>
 Property | Value
@@ -651,7 +686,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#minimum`
 Description | Minimum value of a distribution
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:decimal](http://www.w3.org/2001/XMLSchema#decimal) (c)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />
 
 ### Standard deviation <a name="standardDeviation"></a>
 Property | Value
@@ -659,7 +694,7 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#standardDeviation`
 Description | Standard deviation of a distribution
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:decimal](http://www.w3.org/2001/XMLSchema#decimal) (c)<br />
+Range(s) |[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />
 
 ### Statistical property <a name="statisticalProperty"></a>
 Property | Value
@@ -674,15 +709,31 @@ Property | Value
 URI | `https://w3id.org/riverbench/schema/metadata#sum`
 Description | Sum of all values in the distribution. In statistics about counts, this corresponds to the total number of given elements in the dataset.
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:decimal](http://www.w3.org/2001/XMLSchema#decimal) (c)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />[xsd:double](http://www.w3.org/2001/XMLSchema#double) (c)<br />
 
-### Unique count (estimated) <a name="uniqueCount"></a>
+### Unique count <a name="uniqueCount"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#uniqueCount`
-Description | Only used for count statistics. Indicates how many unique elements are in the entire dataset. The value is estimated with a Bloom filter and is accurate to ~1%.
+Description | Only used for count statistics. Indicates how many unique elements are in the entire dataset. The value may be estimated using a HyperLogLog sketch. In that case, rb:uniqueCountLowerBound and rb:uniqueCountLowerBound properties are also set on the subject.
 Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
-Range(s) |[xsd:integer](http://www.w3.org/2001/XMLSchema#integer) (c)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />
+
+### Unique count lower bound estimate <a name="uniqueCountLowerBound"></a>
+Property | Value
+--- | ---
+URI | `https://w3id.org/riverbench/schema/metadata#uniqueCountLowerBound`
+Description | Lower bound estimate of how many unique elements are in the entire dataset. The estimate is given for a 95% confidence interval.
+Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />
+
+### Unique count upper bound estimate <a name="uniqueCountUpperBound"></a>
+Property | Value
+--- | ---
+URI | `https://w3id.org/riverbench/schema/metadata#uniqueCountUpperBound`
+Description | Upper bound estimate of how many unique elements are in the entire dataset. The estimate is given for a 95% confidence interval.
+Super-properties |[Statistical property](#statisticalProperty) (dp)<br />
+Range(s) |[xsd:long](http://www.w3.org/2001/XMLSchema#long) (c)<br />
 
 ### Uses generalized RDF datasets <a name="usesGeneralizedRdfDatasets"></a>
 Property | Value
@@ -708,29 +759,38 @@ Description | Indicates a benchmark metric that is used in a benchmark. Values o
 Super-properties |[owl:topDataProperty](http://www.w3.org/2002/07/owl#topDataProperty)<br />
 Range(s) |[xsd:string](http://www.w3.org/2001/XMLSchema#string) (c)<br />
 
-### Uses RDF-star <a name="usesRdfStar"></a>
+### Uses RDF-star (deprecated) <a name="usesRdfStar"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#usesRdfStar`
-Description | Whether the dataset uses RDF-star features.
+Description | Whether the dataset uses RDF-star features. This property is deprecated since RiverBench schema release 2.2.0. Use rb:usesTripleTerms instead.
+Super-properties |[Conformance property](#conformanceProperty) (dp)<br />
+Range(s) |[xsd:boolean](http://www.w3.org/2001/XMLSchema#boolean) (c)<br />
+
+### Uses triple terms <a name="usesTripleTerms"></a>
+Property | Value
+--- | ---
+URI | `https://w3id.org/riverbench/schema/metadata#usesTripleTerms`
+Description | Whether the dataset uses RDF 1.2 triple terms (including reified triples and annotations).
 Super-properties |[Conformance property](#conformanceProperty) (dp)<br />
 Range(s) |[xsd:boolean](http://www.w3.org/2001/XMLSchema#boolean) (c)<br />
 
 
 ## Named Individuals
-[Flat distribution](#flatDistribution),
+[Flat distribution (RDF Messages)](#flatDistribution),
 [Full distribution](#fullDistribution),
 [Jelly distribution](#jellyDistribution),
+[Jelly-RDF 1.2 distribution](#jelly12Distribution),
 [Partial distribution](#partialDistribution),
 [Stream distribution](#streamDistribution),
 [YAGO annotated facts target](#yagoTarget),
 
-### Flat distribution <a name="flatDistribution"></a>
+### Flat distribution (RDF Messages) <a name="flatDistribution"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#flatDistribution`
 Class(es) | [RiverBench distribution type](#DistributionType)
-Description | The dataset is distributed as a single flat file.
+Description | The dataset is distributed as a single flat file, using the RDF Message Log format.
 
 ### Full distribution <a name="fullDistribution"></a>
 Property | Value
@@ -739,12 +799,19 @@ URI | `https://w3id.org/riverbench/schema/metadata#fullDistribution`
 Class(es) | [RiverBench distribution type](#DistributionType)
 Description | A full distribution, including all data in the dataset.
 
+### Jelly-RDF 1.2 distribution <a name="jelly12Distribution"></a>
+Property | Value
+--- | ---
+URI | `https://w3id.org/riverbench/schema/metadata#jelly12Distribution`
+Class(es) | [RiverBench distribution type](#DistributionType)
+Description | A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.
+
 ### Jelly distribution <a name="jellyDistribution"></a>
 Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#jellyDistribution`
 Class(es) | [RiverBench distribution type](#DistributionType)
-Description | A streaming distribution in the Jelly binary format.
+Description | A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.
 
 ### Partial distribution <a name="partialDistribution"></a>
 Property | Value
@@ -765,7 +832,7 @@ Property | Value
 --- | ---
 URI | `https://w3id.org/riverbench/schema/metadata#yagoTarget`
 Class(es) | [Custom SHACL target](#CustomShaclTarget)
-Description | Custom SHACL-like target for the yago-annotated-facts dataset in RiverBench. Targets the subject of any quoted triple in the graph. There is always exactly one such unique subject.
+Description | Custom SHACL-like target for the yago-annotated-facts dataset in RiverBench. Targets the subject of any triple term in the graph. There is always exactly one such unique subject.
 
 ## Namespaces
 * **default (rb)**
