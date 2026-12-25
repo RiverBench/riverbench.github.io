@@ -32,6 +32,12 @@
         {
             "@id": "_:b30",
             "@type": "Person",
+            "name": "CityPulse EU FP7 project",
+            "sameAs": "http://iot.ee.surrey.ac.uk:8080/index.html"
+        },
+        {
+            "@id": "_:b31",
+            "@type": "Person",
             "alternateName": "Ostrzyciel",
             "description": "Processing the dataset",
             "name": "Piotr Sowiński",
@@ -39,16 +45,10 @@
                 "https://orcid.org/0000-0002-2543-9461",
                 "https://github.com/Ostrzyciel"
             ]
-        },
-        {
-            "@id": "_:b31",
-            "@type": "Person",
-            "name": "CityPulse EU FP7 project",
-            "sameAs": "http://iot.ee.surrey.ac.uk:8080/index.html"
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
