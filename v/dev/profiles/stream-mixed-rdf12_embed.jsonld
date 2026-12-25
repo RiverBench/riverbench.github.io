@@ -32,6 +32,9 @@
             "@id": "https://w3id.org/riverbench/datasets/muziekweb/dev"
         },
         {
+            "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev"
+        },
+        {
             "@id": "https://w3id.org/riverbench/datasets/openaire-lod/dev"
         },
         {
