@@ -6,9 +6,9 @@ This page lists all stable releases of RiverBench. You can switch between releas
 
 See also: [versioning and releases documentation](documentation/versioning.md).
 
-## RiverBench 3.0.0
+## [RiverBench 3.0.0](https://w3id.org/riverbench/v/3.0.0)
 
-**Not released yet**
+**Release date: 2026-12-26**
 
 Major release which moved RiverBench from RDF-star to RDF 1.2, and changed the format of the flat distributions. Two new datasets were added.
 
