@@ -22,9 +22,9 @@ Streaming datasets (RDF 1.1 standard only)
     - [stream-named-graphs (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-named-graphs)
     - [stream-ts-named-graphs (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-ts-named-graphs)
 - **<abbr title="Indicates that this profile's datasets are all in the other profile">Is subset of profile</abbr>**: 
-    - [stream-datasets-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-datasets-rdfstar)
+    - [stream-datasets-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-datasets-rdf12)
     - [stream-mixed (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-mixed)
-    - [stream-mixed-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-mixed-rdfstar)
+    - [stream-mixed-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-mixed-rdf12)
 - **<abbr title="Indicates which datasets are included in the profile">Includes dataset</abbr>**: 
     - [assist-iot-weather-graphs (dev)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev)
     - [citypulse-traffic-graphs (dev)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev)
@@ -54,7 +54,11 @@ Streaming datasets (RDF 1.1 standard only)
                 - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**: <abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr> ([rb:hasDistributionType](https://w3id.org/riverbench/schema/metadata#hasDistributionType))
         - **Or (​2)**    
             - **<abbr title="Links a shape to its property shapes.">Property</abbr>**:     
-                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
+                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
+                - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**: <abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr> ([rb:hasDistributionType](https://w3id.org/riverbench/schema/metadata#hasDistributionType))
+        - **Or (​3)**    
+            - **<abbr title="Links a shape to its property shapes.">Property</abbr>**:     
+                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> ([rb:jelly12Distribution](https://w3id.org/riverbench/schema/metadata#jelly12Distribution))
                 - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**: <abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr> ([rb:hasDistributionType](https://w3id.org/riverbench/schema/metadata#hasDistributionType))
     - **<abbr title="Links a shape to a class, indicating that all instances of the class must conform to the shape.">Target class</abbr>**: <abbr title="A distribution of a dataset in the RiverBench benchmark suite.">RiverBench dataset distribution</abbr> ([rb:Distribution](https://w3id.org/riverbench/schema/metadata#Distribution))
 
@@ -93,6 +97,6 @@ Dataset | 10K | 100K | 1M | Full
 
 Dataset | 10K | 100K | 1M | Full
 --- | --- | --- | --- | ---
-[assist-iot-weather-graphs](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev) | – | – | – | –
-[citypulse-traffic-graphs](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev) | – | – | – | –
-[nanopubs](https://w3id.org/riverbench/datasets/nanopubs/dev) | – | – | – | –
+[assist-iot-weather-graphs](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev) | <abbr title="10,000 stream elements; 1,160,000 statements">[10K (351.2 KB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev/files/jelly_10K.2.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 11,600,000 statements">[100K (3.4 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev/files/jelly_100K.2.jelly.gz)</abbr> | – | <abbr title="701,278 stream elements; 81,348,248 statements">[Full (23.7 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev/files/jelly_full.2.jelly.gz)</abbr>
+[citypulse-traffic-graphs](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev) | <abbr title="10,000 stream elements; 370,000 statements">[10K (2.7 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev/files/jelly_10K.2.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,700,000 statements">[100K (26.7 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev/files/jelly_100K.2.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 37,000,000 statements">[1M (265.9 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev/files/jelly_1M.2.jelly.gz)</abbr> | <abbr title="4,382,599 stream elements; 162,156,163 statements">[Full (1.1 GB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/dev/files/jelly_full.2.jelly.gz)</abbr>
+[nanopubs](https://w3id.org/riverbench/datasets/nanopubs/dev) | <abbr title="10,000 stream elements; 340,000 statements">[10K (1.9 MB)](https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_10K.2.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,307,350 statements">[100K (19.4 MB)](https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_100K.2.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 33,423,542 statements">[1M (222.1 MB)](https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_1M.2.jelly.gz)</abbr> | <abbr title="5,000,000 stream elements; 171,885,662 statements">[Full (979.9 MB)](https://w3id.org/riverbench/datasets/nanopubs/dev/files/jelly_full.2.jelly.gz)</abbr>

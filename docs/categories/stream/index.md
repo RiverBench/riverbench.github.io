@@ -20,7 +20,7 @@ Below you will find a list of tasks that are part of this benchmark category.
 ## Benchmark profiles
 
 Profiles in RiverBench group datasets that share common technical characteristics.
-For example, whether the datasets consist of triples or quads, if they use RDF-star, etc.
+For example, whether the datasets consist of triples or quads, if they use RDF 1.2 triple terms, etc.
 The profiles are intended to be used in benchmarks to compare the performance of different systems on a well-defined collection of datasets.
 
 See the **[quick start guide](../../documentation/using.md)** for more information on how to use the profiles, tasks, and datasets.
@@ -58,15 +58,15 @@ See the **[quick start guide](../../documentation/using.md)** for more informati
     - [stream-throughput-end-to-end (dev)](https://w3id.org/riverbench/v/dev/tasks/stream-throughput-end-to-end)
 - **<abbr title="For benchmark categories this property indicates profiles that belong to the category.">Has benchmark profile</abbr>**: 
     - [stream-datasets (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-datasets)
-    - [stream-datasets-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-datasets-rdfstar)
+    - [stream-datasets-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-datasets-rdf12)
     - [stream-graphs (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-graphs)
-    - [stream-graphs-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-graphs-rdfstar)
+    - [stream-graphs-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-graphs-rdf12)
     - [stream-mixed (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-mixed)
-    - [stream-mixed-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-mixed-rdfstar)
+    - [stream-mixed-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-mixed-rdf12)
     - [stream-named-graphs (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-named-graphs)
-    - [stream-named-graphs-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-named-graphs-rdfstar)
+    - [stream-named-graphs-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-named-graphs-rdf12)
     - [stream-subject-graphs (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-subject-graphs)
-    - [stream-subject-graphs-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-subject-graphs-rdfstar)
+    - [stream-subject-graphs-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-subject-graphs-rdf12)
     - [stream-ts-named-graphs (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-ts-named-graphs)
-    - [stream-ts-named-graphs-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-ts-named-graphs-rdfstar)
+    - [stream-ts-named-graphs-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/stream-ts-named-graphs-rdf12)
 
