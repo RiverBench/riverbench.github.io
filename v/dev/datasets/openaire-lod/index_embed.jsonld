@@ -35,8 +35,7 @@
         {
             "@id": "_:b5",
             "@type": "Person",
-            "name": "George Papastefanatos",
-            "sameAs": "https://orcid.org/0000-0002-9273-9843"
+            "name": "Christoph Lange"
         },
         {
             "@id": "_:b50",
@@ -58,16 +57,17 @@
         {
             "@id": "_:b61",
             "@type": "Person",
-            "name": "Christoph Lange"
+            "name": "Sahar Vahdati"
         },
         {
             "@id": "_:b56",
             "@type": "Person",
-            "name": "Sahar Vahdati"
+            "name": "George Papastefanatos",
+            "sameAs": "https://orcid.org/0000-0002-9273-9843"
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
