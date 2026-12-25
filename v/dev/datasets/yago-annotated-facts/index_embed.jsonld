@@ -26,12 +26,6 @@
         {
             "@id": "_:b49",
             "@type": "Person",
-            "name": "The creators and contributors of Wikidata",
-            "sameAs": "https://www.wikidata.org/"
-        },
-        {
-            "@id": "_:b69",
-            "@type": "Person",
             "alternateName": "Ostrzyciel",
             "name": "Piotr Sowiński",
             "sameAs": [
@@ -40,14 +34,20 @@
             ]
         },
         {
-            "@id": "_:b23",
+            "@id": "_:b69",
             "@type": "Person",
             "name": "The YAGO team of Télécom Paris and the Max Planck Institute for Informatics",
             "sameAs": "https://yago-knowledge.org/contributors"
+        },
+        {
+            "@id": "_:b23",
+            "@type": "Person",
+            "name": "The creators and contributors of Wikidata",
+            "sameAs": "https://www.wikidata.org/"
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
@@ -56,7 +56,7 @@
     },
     "description": {
         "@language": "en",
-        "@value": "This is a subset of the [YAGO 4 knowledge base](https://yago-knowledge.org/downloads/yago-4) ([paper](https://suchanek.name/work/publications/eswc-2020-yago.pdf)), based on Wikidata, [version from February 24, 2020](https://yago-knowledge.org/data/yago4/full/2020-02-24/). This dataset includes only the fact annotations in RDF-star, that is facts about facts. Each stream element corresponds to one item in Wikidata."
+        "@value": "This is a subset of the [YAGO 4 knowledge base](https://yago-knowledge.org/downloads/yago-4) ([paper](https://suchanek.name/work/publications/eswc-2020-yago.pdf)), based on Wikidata, [version from February 24, 2020](https://yago-knowledge.org/data/yago4/full/2020-02-24/). This dataset includes only the fact annotations, that is facts about facts, represented with RDF 1.2 triple terms. Each stream element corresponds to one item in Wikidata."
     },
     "distribution": [
         {
