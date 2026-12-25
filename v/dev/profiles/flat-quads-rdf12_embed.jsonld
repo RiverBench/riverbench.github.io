@@ -17,6 +17,9 @@
     },
     "hasPart": [
         {
+            "@id": "https://w3id.org/riverbench/datasets/nanopubs/dev"
+        },
+        {
             "@id": "https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/dev"
         },
         {
