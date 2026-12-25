@@ -74,7 +74,7 @@ The dataset is a real application of RDF streaming (originally streamed over MQT
         - **<abbr title="This axiom needed so that Protege loads DCAT 3 without errors.">Homepage</abbr>**: [https://assist-iot.eu/](https://assist-iot.eu/)
 - **<abbr title="A legal document giving official permission to do something with the resource.">License</abbr>**: [https://spdx.org/licenses/CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0)
 - **<abbr title="Date of formal issuance of the resource.">Date Issued</abbr>**: 2023-05-04
-- **<abbr title="Date on which the resource was changed.">Date Modified</abbr>**: 2026-10-22
+- **<abbr title="Date on which the resource was changed.">Date Modified</abbr>**: 2026-12-25
 - **<abbr title="A Web page that can be navigated to in a Web browser to gain access to the catalog, a dataset, its distributions and/or additional information.">Landing page</abbr>**: [assist-iot-weather (dev)](https://w3id.org/riverbench/datasets/assist-iot-weather/dev)
 
 ## Technical metadata
@@ -99,10 +99,10 @@ The dataset is a real application of RDF streaming (originally streamed over MQT
     - [http://www.w3.org/ns/sosa](http://www.w3.org/ns/sosa)
     - [http://www.w3.org/ns/ssn](http://www.w3.org/ns/ssn)
 - **<abbr title="Whether the dataset is RDF 1.1-compliant, i.e., does not use any non-standard features, like generalized triples.">Conforms to W3C RDF 1.1 specification</abbr>**: yes
-- **<abbr title="Whether the dataset is RDF-star compliant, i.e., does not use any non-standard features. Note that all standard RDF 1.1 datasets also qualify, as RDF-star is a superset of RDF 1.1.">Conforms to W3C RDF-star draft specification as of December 17, 2021</abbr>**: yes
+- **<abbr title="Whether the dataset is RDF 1.2-compliant, i.e., does not use any non-standard features, like generalized triples. Note that all standard RDF 1.1 datasets also qualify, as RDF 1.2 is a superset of RDF 1.1.">Conforms to W3C RDF 1.2 specification</abbr>**: yes
 - **<abbr title="Whether the dataset uses the non-standard generalized triples feature">Uses generalized triples</abbr>**: no
 - **<abbr title="Whether the dataset uses the non-standard generalized datasets feature. A 'dataset' here is used in the same meaning as in the RDF 1.1 specification.">Uses generalized RDF datasets</abbr>**: no
-- **<abbr title="Whether the dataset uses RDF-star features.">Uses RDF-star</abbr>**: no
+- **<abbr title="Whether the dataset uses RDF 1.2 triple terms (including reified triples and annotations).">Uses triple terms</abbr>**: no
 - **<abbr title="minimum time period resolvable in a dataset.">Temporal resolution</abbr>**: PT10S
 - **<abbr title="A language of the resource.">Language</abbr>**: `en`
 
@@ -192,7 +192,7 @@ The full metadata of all distributions can be found below.
 - **<abbr title="Canonical file name of this distribution">Has file name</abbr>**: `jelly_full.jelly.gz`
 - **<abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr>**: 
     - <abbr title="A full distribution, including all data in the dataset.">Full distribution</abbr> ([rb:fullDistribution](https://w3id.org/riverbench/schema/metadata#fullDistribution))
-    - <abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
+    - <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
 - **<abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr>**: 
     - **RDF stream type usage (​1)**    
         - **Type**: <abbr title="Class for instances of using an RDF stream type, in a program, an academic paper, or elsewhere. This class is suitable for annotating both theoretical uses and practical ones, i.e., real streams or datasets.  Instances of this class should have the stax:hasStreamType property pointing to a concrete stream type. The stax:usedIn property is recommended to indicate where the stream is used – alternatively you can use its inverse (stax:hasStreamTypeUsage). The use of other properties (e.g., rdfs:label, rdfs:comment) is encouraged to give more context about the usage.  Note that 'stream type usage' is a subjective assertion and instances of this class may be annotated with additional provenance properties to explain who made the assertion. There can be multiple views on what type of stream is in use, depending on the involved actor, processing step, etc.">RDF stream type usage</abbr> ([stax:RdfStreamTypeUsage](https://w3id.org/stax/ontology#RdfStreamTypeUsage))
@@ -225,7 +225,7 @@ The full metadata of all distributions can be found below.
 - **<abbr title="Canonical file name of this distribution">Has file name</abbr>**: `jelly_full.2.jelly.gz`
 - **<abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr>**: 
     - <abbr title="A full distribution, including all data in the dataset.">Full distribution</abbr> ([rb:fullDistribution](https://w3id.org/riverbench/schema/metadata#fullDistribution))
-    - [metadata (dev)](https://w3id.org/riverbench/schema/metadata#jelly12Distribution)
+    - <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> ([rb:jelly12Distribution](https://w3id.org/riverbench/schema/metadata#jelly12Distribution))
 - **<abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr>**: 
     - **RDF stream type usage (​1)**    
         - **Type**: <abbr title="Class for instances of using an RDF stream type, in a program, an academic paper, or elsewhere. This class is suitable for annotating both theoretical uses and practical ones, i.e., real streams or datasets.  Instances of this class should have the stax:hasStreamType property pointing to a concrete stream type. The stax:usedIn property is recommended to indicate where the stream is used – alternatively you can use its inverse (stax:hasStreamTypeUsage). The use of other properties (e.g., rdfs:label, rdfs:comment) is encouraged to give more context about the usage.  Note that 'stream type usage' is a subjective assertion and instances of this class may be annotated with additional provenance properties to explain who made the assertion. There can be multiple views on what type of stream is in use, depending on the involved actor, processing step, etc.">RDF stream type usage</abbr> ([stax:RdfStreamTypeUsage](https://w3id.org/stax/ontology#RdfStreamTypeUsage))
@@ -314,7 +314,7 @@ The full metadata of all distributions can be found below.
 - **<abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr>**: `jelly-100k`
 - **<abbr title="Canonical file name of this distribution">Has file name</abbr>**: `jelly_100K.jelly.gz`
 - **<abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr>**: 
-    - <abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
+    - <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
     - <abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> ([rb:partialDistribution](https://w3id.org/riverbench/schema/metadata#partialDistribution))
 - **<abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr>**: 
     - **RDF stream type usage (​1)**    
@@ -347,8 +347,8 @@ The full metadata of all distributions can be found below.
 - **<abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr>**: `jelly12-100k`
 - **<abbr title="Canonical file name of this distribution">Has file name</abbr>**: `jelly_100K.2.jelly.gz`
 - **<abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr>**: 
+    - <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> ([rb:jelly12Distribution](https://w3id.org/riverbench/schema/metadata#jelly12Distribution))
     - <abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> ([rb:partialDistribution](https://w3id.org/riverbench/schema/metadata#partialDistribution))
-    - [metadata (dev)](https://w3id.org/riverbench/schema/metadata#jelly12Distribution)
 - **<abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr>**: 
     - **RDF stream type usage (​1)**    
         - **Type**: <abbr title="Class for instances of using an RDF stream type, in a program, an academic paper, or elsewhere. This class is suitable for annotating both theoretical uses and practical ones, i.e., real streams or datasets.  Instances of this class should have the stax:hasStreamType property pointing to a concrete stream type. The stax:usedIn property is recommended to indicate where the stream is used – alternatively you can use its inverse (stax:hasStreamTypeUsage). The use of other properties (e.g., rdfs:label, rdfs:comment) is encouraged to give more context about the usage.  Note that 'stream type usage' is a subjective assertion and instances of this class may be annotated with additional provenance properties to explain who made the assertion. There can be multiple views on what type of stream is in use, depending on the involved actor, processing step, etc.">RDF stream type usage</abbr> ([stax:RdfStreamTypeUsage](https://w3id.org/stax/ontology#RdfStreamTypeUsage))
@@ -437,7 +437,7 @@ The full metadata of all distributions can be found below.
 - **<abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr>**: `jelly-10k`
 - **<abbr title="Canonical file name of this distribution">Has file name</abbr>**: `jelly_10K.jelly.gz`
 - **<abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr>**: 
-    - <abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
+    - <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
     - <abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> ([rb:partialDistribution](https://w3id.org/riverbench/schema/metadata#partialDistribution))
 - **<abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr>**: 
     - **RDF stream type usage (​1)**    
@@ -470,8 +470,8 @@ The full metadata of all distributions can be found below.
 - **<abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr>**: `jelly12-10k`
 - **<abbr title="Canonical file name of this distribution">Has file name</abbr>**: `jelly_10K.2.jelly.gz`
 - **<abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr>**: 
+    - <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> ([rb:jelly12Distribution](https://w3id.org/riverbench/schema/metadata#jelly12Distribution))
     - <abbr title="A partial distribution, including only a subset of the data in the dataset. The rb:hasStreamElementCount property indicates the length of this distribution.">Partial distribution</abbr> ([rb:partialDistribution](https://w3id.org/riverbench/schema/metadata#partialDistribution))
-    - [metadata (dev)](https://w3id.org/riverbench/schema/metadata#jelly12Distribution)
 - **<abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr>**: 
     - **RDF stream type usage (​1)**    
         - **Type**: <abbr title="Class for instances of using an RDF stream type, in a program, an academic paper, or elsewhere. This class is suitable for annotating both theoretical uses and practical ones, i.e., real streams or datasets.  Instances of this class should have the stax:hasStreamType property pointing to a concrete stream type. The stax:usedIn property is recommended to indicate where the stream is used – alternatively you can use its inverse (stax:hasStreamTypeUsage). The use of other properties (e.g., rdfs:label, rdfs:comment) is encouraged to give more context about the usage.  Note that 'stream type usage' is a subjective assertion and instances of this class may be annotated with additional provenance properties to explain who made the assertion. There can be multiple views on what type of stream is in use, depending on the involved actor, processing step, etc.">RDF stream type usage</abbr> ([stax:RdfStreamTypeUsage](https://w3id.org/stax/ontology#RdfStreamTypeUsage))
@@ -513,7 +513,7 @@ The full metadata of all distributions can be found below.
 | **<abbr title="Statistics about the number of language literals in the dataset.">Language literals</abbr>** | 0 | <abbr title="Estimated value. Lower bound: 0, upper bound: 0 (95% confidence).">~0</abbr> | 0.00 | 0.00 | 0 | 0 |
 | **<abbr title="Statistics about the count of datatypes (NOT datatype literals) in the dataset. This statistic does not include rdf:langString and xsd:string.">Datatypes</abbr>** | 2,103,834 | 3 | 3.00 | 0.00 | 3 | 3 |
 | **<abbr title="Statistics about the number of ASCII control characters except HT, LF, and CR (0x00-0x08, 0x0B, 0x0C, 0x0E-0x1F) in literals. These characters are allowed in RDF literals, but some serializations (e.g., RDF/XML) may not be able to encode them. See the documentation page 'Dataset compatibility notes' for more details.">ASCII control chars</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
-| **<abbr title="Statistics about the number of quoted triples in the dataset.">Quoted triples</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
+| **<abbr title="Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.">Quoted triples</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
 | **<abbr title="Statistics about the number of subjects in the dataset.">Subjects</abbr>** | 21,038,340 | <abbr title="Estimated value. Lower bound: 12,571,188, upper bound: 12,735,793 (95% confidence).">~12,652,956</abbr> | 30.00 | 0.00 | 30 | 30 |
 | **<abbr title="Statistics about the number of predicates in the dataset.">Predicates</abbr>** | 8,415,336 | <abbr title="Estimated value. Lower bound: 12, upper bound: 12 (95% confidence).">~12</abbr> | 12.00 | 0.00 | 12 | 12 |
 | **<abbr title="Statistics about the number of objects in the dataset.">Objects</abbr>** | 39,372,282 | <abbr title="Estimated value. Lower bound: 6,956,241, upper bound: 7,047,325 (95% confidence).">~7,001,487</abbr> | 56.14 | 0.69 | 54 | 57 |
@@ -535,7 +535,7 @@ The full metadata of all distributions can be found below.
 | **<abbr title="Statistics about the number of language literals in the dataset.">Language literals</abbr>** | 0 | <abbr title="Estimated value. Lower bound: 0, upper bound: 0 (95% confidence).">~0</abbr> | 0.00 | 0.00 | 0 | 0 |
 | **<abbr title="Statistics about the count of datatypes (NOT datatype literals) in the dataset. This statistic does not include rdf:langString and xsd:string.">Datatypes</abbr>** | 300,000 | 3 | 3.00 | 0.00 | 3 | 3 |
 | **<abbr title="Statistics about the number of ASCII control characters except HT, LF, and CR (0x00-0x08, 0x0B, 0x0C, 0x0E-0x1F) in literals. These characters are allowed in RDF literals, but some serializations (e.g., RDF/XML) may not be able to encode them. See the documentation page 'Dataset compatibility notes' for more details.">ASCII control chars</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
-| **<abbr title="Statistics about the number of quoted triples in the dataset.">Quoted triples</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
+| **<abbr title="Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.">Quoted triples</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
 | **<abbr title="Statistics about the number of subjects in the dataset.">Subjects</abbr>** | 3,000,000 | <abbr title="Estimated value. Lower bound: 1,782,064, upper bound: 1,805,398 (95% confidence).">~1,793,655</abbr> | 30.00 | 0.00 | 30 | 30 |
 | **<abbr title="Statistics about the number of predicates in the dataset.">Predicates</abbr>** | 1,200,000 | <abbr title="Estimated value. Lower bound: 12, upper bound: 12 (95% confidence).">~12</abbr> | 12.00 | 0.00 | 12 | 12 |
 | **<abbr title="Statistics about the number of objects in the dataset.">Objects</abbr>** | 5,605,786 | <abbr title="Estimated value. Lower bound: 995,523, upper bound: 1,008,558 (95% confidence).">~1,001,998</abbr> | 56.06 | 0.61 | 54 | 57 |
@@ -557,7 +557,7 @@ The full metadata of all distributions can be found below.
 | **<abbr title="Statistics about the number of language literals in the dataset.">Language literals</abbr>** | 0 | <abbr title="Estimated value. Lower bound: 0, upper bound: 0 (95% confidence).">~0</abbr> | 0.00 | 0.00 | 0 | 0 |
 | **<abbr title="Statistics about the count of datatypes (NOT datatype literals) in the dataset. This statistic does not include rdf:langString and xsd:string.">Datatypes</abbr>** | 30,000 | 3 | 3.00 | 0.00 | 3 | 3 |
 | **<abbr title="Statistics about the number of ASCII control characters except HT, LF, and CR (0x00-0x08, 0x0B, 0x0C, 0x0E-0x1F) in literals. These characters are allowed in RDF literals, but some serializations (e.g., RDF/XML) may not be able to encode them. See the documentation page 'Dataset compatibility notes' for more details.">ASCII control chars</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
-| **<abbr title="Statistics about the number of quoted triples in the dataset.">Quoted triples</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
+| **<abbr title="Statistics about the number of quoted triples (triple terms in RDF 1.2) in the dataset.">Quoted triples</abbr>** | 0 | _N/A_ | 0.00 | 0.00 | 0 | 0 |
 | **<abbr title="Statistics about the number of subjects in the dataset.">Subjects</abbr>** | 300,000 | <abbr title="Estimated value. Lower bound: 179,216, upper bound: 181,563 (95% confidence).">~180,382</abbr> | 30.00 | 0.00 | 30 | 30 |
 | **<abbr title="Statistics about the number of predicates in the dataset.">Predicates</abbr>** | 120,000 | <abbr title="Estimated value. Lower bound: 12, upper bound: 12 (95% confidence).">~12</abbr> | 12.00 | 0.00 | 12 | 12 |
 | **<abbr title="Statistics about the number of objects in the dataset.">Objects</abbr>** | 560,737 | <abbr title="Estimated value. Lower bound: 100,121, upper bound: 101,432 (95% confidence).">~100,773</abbr> | 56.07 | 0.60 | 54 | 57 |
