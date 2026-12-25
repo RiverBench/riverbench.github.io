@@ -32,21 +32,21 @@
         {
             "@id": "_:b67",
             "@type": "Person",
-            "name": "MesoWest, a project within the Department of Meterology at the University of Utah"
-        },
-        {
-            "@id": "_:b68",
-            "@type": "Person",
             "alternateName": "Ostrzyciel",
             "name": "Piotr Sowiński",
             "sameAs": [
                 "https://orcid.org/0000-0002-2543-9461",
                 "https://github.com/Ostrzyciel"
             ]
+        },
+        {
+            "@id": "_:b68",
+            "@type": "Person",
+            "name": "MesoWest, a project within the Department of Meterology at the University of Utah"
         }
     ],
     "dateModified": {
-        "@value": "2026-10-22",
+        "@value": "2026-12-25",
         "@type": "http://www.w3.org/2001/XMLSchema#date"
     },
     "datePublished": {
