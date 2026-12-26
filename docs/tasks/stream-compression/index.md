@@ -1,6 +1,6 @@
-<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 2.1.0</abbr></div></div>
+<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 3.0.0</abbr></div></div>
 
-# Task: Grouped RDF stream compression (2.1.0)
+# Task: Grouped RDF stream compression (3.0.0)
 
 Task identifier: `stream-compression`
 
@@ -20,8 +20,8 @@ In this task, the time taken to serialize and deserialize the data is not consid
 
 ### Metrics
 
-- The primary metric is the serialized representation size of the RDF data, in bytes.
-- Additionally, the compression ratio can be calculated as the ratio of the reference size to the compressed size. The reference size is the size of the same data serialized using a baseline method, e.g., the N-Triples serialization format.
+- **Serialized representation size** – the primary metric, size of the serialized RDF data, in bytes.
+- **Compression ratio** – additionally, the compression ratio can be calculated as the ratio of the reference size to the compressed size. The reference size is the size of the same data serialized using a baseline method, e.g., the N-Triples serialization format.
     - In the RDF literature, the "compression ratio" is often defined as the inverse of the above definition and expressed as a percentage. For example, a compression ratio of (50%) means that the compressed data is half the size of the reference data.
 
 ## Results
@@ -44,9 +44,9 @@ In this task, the time taken to serialize and deserialize the data is not consid
 
 !!! info
 
-    :fontawesome-solid-diagram-project: Download this metadata in RDF: **[Turtle](https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression.ttl)**, **[N-Triples](https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression.nt)**, **[RDF/XML](https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression.rdf)**, **[Jelly](https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression.jelly)**
+    :fontawesome-solid-diagram-project: Download this metadata in RDF: **[Turtle](https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression.ttl)**, **[N-Triples](https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression.nt)**, **[RDF/XML](https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression.rdf)**, **[Jelly](https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression.jelly)**, **[Jelly 1.2](https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression.2.jelly)**
     <br>:material-github: Source repository: **[category-stream](https://github.com/RiverBench/category-stream)**
-    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression`](https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression)
+    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression`](https://w3id.org/riverbench/v/3.0.0/tasks/stream-compression)
 
 
 
@@ -55,14 +55,14 @@ In this task, the time taken to serialize and deserialize the data is not consid
 - **<abbr title="A name given to the resource.">Title</abbr>**: Grouped RDF stream compression _(<abbr title="English">en</abbr>)_
 - **<abbr title="An account of the resource.">Description</abbr>**: A benchmark task measuring the compression efficiency of serializations for grouped RDF streams. _(<abbr title="English">en</abbr>)_
 - **<abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr>**: `stream-compression`
-- **<abbr title="Version tag of an artifact">Has version</abbr>**: 2.1.0
+- **<abbr title="The version indicator (name or identifier) of a resource.">Version</abbr>**: 3.0.0
 - **<abbr title="An entity responsible for making the resource.">Creator</abbr>**: 
     - **<abbr title="A name for some thing.">Name</abbr>**: Piotr Sowiński
     - **<abbr title="A short informal nickname characterising an agent (includes login identifiers, IRC and other chat nicknames).">Nickname</abbr>**: Ostrzyciel
-    - **<abbr title="This axiom needed so that Protege loads DCAT2 without errors.">Homepage</abbr>**:     
+    - **<abbr title="This axiom needed so that Protege loads DCAT 3 without errors.">Homepage</abbr>**:     
         -  ([https://orcid.org/0000-0002-2543-9461](https://orcid.org/0000-0002-2543-9461))
         - Ostrzyciel ([https://github.com/Ostrzyciel](https://github.com/Ostrzyciel))
-- **<abbr title="Indicates that the subject (either a task or a profile) is in benchmark category. This property is functional (each task/profile must be in exactly one benchmark category).">In benchmark category</abbr>**: [stream (2.1.0)](https://w3id.org/riverbench/v/2.1.0/categories/stream)
-- **<abbr title="Indicates the benchmark suite to which a dataset or profile belongs">In suite</abbr>**: [RiverBench (2.1.0)](https://w3id.org/riverbench/v/2.1.0)
-- **<abbr title="An established standard to which the described resource conforms.">Conforms To</abbr>**: Metadata ([https://w3id.org/riverbench/schema/metadata](https://w3id.org/riverbench/schema/metadata))
+- **<abbr title="Indicates that the subject (either a task or a profile) is in benchmark category. This property is functional (each task/profile must be in exactly one benchmark category).">In benchmark category</abbr>**: [stream (3.0.0)](https://w3id.org/riverbench/v/3.0.0/categories/stream)
+- **<abbr title="The previous version of a resource in a lineage [PAV].">Previous version</abbr>**: [stream-compression (2.1.0)](https://w3id.org/riverbench/v/2.1.0/tasks/stream-compression)
+- **<abbr title="Indicates the benchmark suite to which a dataset or profile belongs">In suite</abbr>**: [RiverBench (3.0.0)](https://w3id.org/riverbench/v/3.0.0)
 
