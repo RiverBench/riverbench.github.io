@@ -1,14 +1,14 @@
-<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 2.1.0</abbr></div></div>
+<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 3.0.0</abbr></div></div>
 
-# Profile: flat-quads (2.1.0)
+# Profile: flat-quads (3.0.0)
 
 Flat sequence of quads (RDF 1.1 standard only)
 
 !!! info
 
-    :fontawesome-solid-diagram-project: Download this metadata in RDF: **[Turtle](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads.ttl)**, **[N-Triples](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads.nt)**, **[RDF/XML](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads.rdf)**, **[Jelly](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads.jelly)**
+    :fontawesome-solid-diagram-project: Download this metadata in RDF: **[Turtle](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads.ttl)**, **[N-Triples](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads.nt)**, **[RDF/XML](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads.rdf)**, **[Jelly](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads.jelly)**, **[Jelly 1.2](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads.2.jelly)**
     <br>:material-github: Source repository: **[category-flat](https://github.com/RiverBench/category-flat)**
-    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads`](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads)
+    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads`](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads)
 
 
 
@@ -16,42 +16,47 @@ Flat sequence of quads (RDF 1.1 standard only)
 
 - **<abbr title="A name given to the resource.">Title</abbr>**: Flat sequence of quads (standard) _(<abbr title="English">en</abbr>)_
 - **<abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr>**: `flat-quads`
-- **<abbr title="Version tag of an artifact">Has version</abbr>**: 2.1.0
-- **<abbr title="Indicates that the subject (either a task or a profile) is in benchmark category. This property is functional (each task/profile must be in exactly one benchmark category).">In benchmark category</abbr>**: [flat (2.1.0)](https://w3id.org/riverbench/v/2.1.0/categories/flat)
+- **<abbr title="The version indicator (name or identifier) of a resource.">Version</abbr>**: 3.0.0
+- **<abbr title="Indicates that the subject (either a task or a profile) is in benchmark category. This property is functional (each task/profile must be in exactly one benchmark category).">In benchmark category</abbr>**: [flat (3.0.0)](https://w3id.org/riverbench/v/3.0.0/categories/flat)
 - **<abbr title="Indicates that this profile's datasets are all in the other profile">Is subset of profile</abbr>**: 
-    - [flat-mixed (2.1.0)](https://w3id.org/riverbench/v/2.1.0/profiles/flat-mixed)
-    - [flat-mixed-rdfstar (2.1.0)](https://w3id.org/riverbench/v/2.1.0/profiles/flat-mixed-rdfstar)
-    - [flat-quads-rdfstar (2.1.0)](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads-rdfstar)
+    - [flat-mixed (3.0.0)](https://w3id.org/riverbench/v/3.0.0/profiles/flat-mixed)
+    - [flat-mixed-rdf12 (3.0.0)](https://w3id.org/riverbench/v/3.0.0/profiles/flat-mixed-rdf12)
+    - [flat-quads-rdf12 (3.0.0)](https://w3id.org/riverbench/v/3.0.0/profiles/flat-quads-rdf12)
+- **<abbr title="The previous version of a resource in a lineage [PAV].">Previous version</abbr>**: [flat-quads (2.1.0)](https://w3id.org/riverbench/v/2.1.0/profiles/flat-quads)
 - **<abbr title="Indicates which datasets are included in the profile">Includes dataset</abbr>**: 
-    - [assist-iot-weather-graphs (1.0.3)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3)
-    - [citypulse-traffic-graphs (1.0.3)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3)
-    - [nanopubs (1.0.3)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3)
-- **<abbr title="Indicates the benchmark suite to which a dataset or profile belongs">In suite</abbr>**: [RiverBench (2.1.0)](https://w3id.org/riverbench/v/2.1.0)
+    - [assist-iot-weather-graphs (1.1.0)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0)
+    - [citypulse-traffic-graphs (1.1.0)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0)
+    - [nanopubs (1.1.0)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0)
+- **<abbr title="Indicates the benchmark suite to which a dataset or profile belongs">In suite</abbr>**: [RiverBench (3.0.0)](https://w3id.org/riverbench/v/3.0.0)
 
 ## Technical metadata
 
 - **<abbr title="Specifies the SHACL shape of distributions that are allowed in a given benchmark profile.">Has dataset shape</abbr>**: 
     - **<abbr title="Links a shape to its property shapes.">Property</abbr>**:     
-        - **Property (1)**    
+        - **Property (​1)**    
             - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="A flat RDF quad stream is a flat RDF stream whose elements are quads.">Flat RDF quad stream</abbr> ([stax:flatQuadStream](https://w3id.org/stax/ontology#flatQuadStream))
             - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**:     
                 - <abbr title="For an RDF stream type usage, this property indicates which stream type is used.">Has stream type</abbr> ([stax:hasStreamType](https://w3id.org/stax/ontology#hasStreamType))
                 - <abbr title="Inverse of stax:isUsageOf – indicates that the subject is related to a usage of an RDF stream type.  The subject for this property can be for example a published stream on the Web (e.g., vocals:RDFStream) or a scientific publication that discusses a usage of an RDF stream type.">Has stream type usage</abbr> ([stax:hasStreamTypeUsage](https://w3id.org/stax/ontology#hasStreamTypeUsage))
-                - **Path (3)**    
+                - **Path (​3)**    
                     - **<abbr title="The (single) value of this property represents a path that is matched zero or more times.">Zero or more path</abbr>**: [http://www.w3.org/2004/02/skos/core#broader](http://www.w3.org/2004/02/skos/core#broader)
-        - **Property (2)**    
+        - **Property (​2)**    
             - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: yes
             - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**: <abbr title="Whether the dataset is RDF 1.1-compliant, i.e., does not use any non-standard features, like generalized triples.">Conforms to W3C RDF 1.1 specification</abbr> ([rb:conformsToRdf11](https://w3id.org/riverbench/schema/metadata#conformsToRdf11))
     - **<abbr title="Links a shape to a class, indicating that all instances of the class must conform to the shape.">Target class</abbr>**: <abbr title="A dataset in the RiverBench benchmark suite">RiverBench dataset</abbr> ([rb:Dataset](https://w3id.org/riverbench/schema/metadata#Dataset))
 - **<abbr title="Specifies the SHACL shape of distributions that are allowed in a given benchmark profile.">Has distribution shape</abbr>**: 
     - **<abbr title="Specifies a list of shapes so that the value nodes must conform to at least one of the shapes.">Or</abbr>**:     
-        - **Or (1)**    
+        - **Or (​1)**    
             - **<abbr title="Links a shape to its property shapes.">Property</abbr>**:     
-                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="A streaming distribution in the Jelly binary format.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
+                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.1.">Jelly distribution</abbr> ([rb:jellyDistribution](https://w3id.org/riverbench/schema/metadata#jellyDistribution))
                 - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**: <abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr> ([rb:hasDistributionType](https://w3id.org/riverbench/schema/metadata#hasDistributionType))
-        - **Or (2)**    
+        - **Or (​2)**    
             - **<abbr title="Links a shape to its property shapes.">Property</abbr>**:     
-                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="The dataset is distributed as a single flat file.">Flat distribution</abbr> ([rb:flatDistribution](https://w3id.org/riverbench/schema/metadata#flatDistribution))
+                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="The dataset is distributed as a single flat file, using the RDF Message Log format.">Flat distribution (RDF Messages)</abbr> ([rb:flatDistribution](https://w3id.org/riverbench/schema/metadata#flatDistribution))
+                - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**: <abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr> ([rb:hasDistributionType](https://w3id.org/riverbench/schema/metadata#hasDistributionType))
+        - **Or (​3)**    
+            - **<abbr title="Links a shape to its property shapes.">Property</abbr>**:     
+                - **<abbr title="Specifies a value that must be among the value nodes.">Has value</abbr>**: <abbr title="A streaming distribution in the Jelly binary format, version Jelly-RDF 1.2. The file is a stream of RDF Messages.">Jelly-RDF 1.2 distribution</abbr> ([rb:jelly12Distribution](https://w3id.org/riverbench/schema/metadata#jelly12Distribution))
                 - **<abbr title="Specifies the property path of a property shape.">Path</abbr>**: <abbr title="Indicates the type of RiverBench dataset distribution">Has distribution type</abbr> ([rb:hasDistributionType](https://w3id.org/riverbench/schema/metadata#hasDistributionType))
     - **<abbr title="Links a shape to a class, indicating that all instances of the class must conform to the shape.">Target class</abbr>**: <abbr title="A distribution of a dataset in the RiverBench benchmark suite.">RiverBench dataset distribution</abbr> ([rb:Distribution](https://w3id.org/riverbench/schema/metadata#Distribution))
 
@@ -68,20 +73,28 @@ To see the size in statements (triples or quads), hover your mouse over the down
 
 !!! note
 
-    There are two available types of distributions for this profile: plain flat files, and the universal distribution in the Jelly format. See the [documentation](../documentation/dataset-release-format.md) for details.
+    There are three available types of distributions for this profile: plain flat files, and the universal distributions in the Jelly-RDF 1.1 and Jelly-RDF 1.2 formats. See the [documentation](../documentation/dataset-release-format.md) for details.
 
 ### Plain flat distributions (N-Quads)
 
 Dataset | 10K | 100K | 1M | Full
 --- | --- | --- | --- | ---
-[assist-iot-weather-graphs](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3) | <abbr title="10,000 stream elements; 1,160,000 statements">[10K (5.0 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3/files/flat_10K.nq.gz)</abbr> | <abbr title="100,000 stream elements; 11,600,000 statements">[100K (50.3 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3/files/flat_100K.nq.gz)</abbr> | – | <abbr title="701,278 stream elements; 81,348,248 statements">[Full (353.0 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3/files/flat_full.nq.gz)</abbr>
-[citypulse-traffic-graphs](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3) | <abbr title="10,000 stream elements; 370,000 statements">[10K (4.0 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/flat_10K.nq.gz)</abbr> | <abbr title="100,000 stream elements; 3,700,000 statements">[100K (39.6 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/flat_100K.nq.gz)</abbr> | <abbr title="1,000,000 stream elements; 37,000,000 statements">[1M (395.9 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/flat_1M.nq.gz)</abbr> | <abbr title="4,382,599 stream elements; 162,156,163 statements">[Full (1.7 GB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/flat_full.nq.gz)</abbr>
-[nanopubs](https://w3id.org/riverbench/datasets/nanopubs/1.0.3) | <abbr title="10,000 stream elements; 340,000 statements">[10K (3.5 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/flat_10K.nq.gz)</abbr> | <abbr title="100,000 stream elements; 3,307,350 statements">[100K (35.7 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/flat_100K.nq.gz)</abbr> | <abbr title="1,000,000 stream elements; 33,423,542 statements">[1M (384.6 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/flat_1M.nq.gz)</abbr> | <abbr title="5,000,000 stream elements; 171,885,662 statements">[Full (1.7 GB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/flat_full.nq.gz)</abbr>
+[assist-iot-weather-graphs](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0) | <abbr title="10,000 stream elements; 1,160,000 statements">[10K (4.8 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/flat_10K.nq.gz)</abbr> | <abbr title="100,000 stream elements; 11,600,000 statements">[100K (47.9 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/flat_100K.nq.gz)</abbr> | – | <abbr title="701,278 stream elements; 81,348,248 statements">[Full (336.0 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/flat_full.nq.gz)</abbr>
+[citypulse-traffic-graphs](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0) | <abbr title="10,000 stream elements; 370,000 statements">[10K (4.0 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/flat_10K.nq.gz)</abbr> | <abbr title="100,000 stream elements; 3,700,000 statements">[100K (39.7 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/flat_100K.nq.gz)</abbr> | <abbr title="1,000,000 stream elements; 37,000,000 statements">[1M (396.9 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/flat_1M.nq.gz)</abbr> | <abbr title="4,382,599 stream elements; 162,156,163 statements">[Full (1.7 GB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/flat_full.nq.gz)</abbr>
+[nanopubs](https://w3id.org/riverbench/datasets/nanopubs/1.1.0) | <abbr title="10,000 stream elements; 340,000 statements">[10K (3.3 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/flat_10K.nq.gz)</abbr> | <abbr title="100,000 stream elements; 3,307,350 statements">[100K (34.7 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/flat_100K.nq.gz)</abbr> | <abbr title="1,000,000 stream elements; 33,423,542 statements">[1M (375.2 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/flat_1M.nq.gz)</abbr> | <abbr title="5,000,000 stream elements; 171,885,662 statements">[Full (1.6 GB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/flat_full.nq.gz)</abbr>
 
 ### Jelly distributions
 
 Dataset | 10K | 100K | 1M | Full
 --- | --- | --- | --- | ---
-[assist-iot-weather-graphs](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3) | <abbr title="10,000 stream elements; 1,160,000 statements">[10K (703.3 KB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3/files/jelly_10K.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 11,600,000 statements">[100K (6.8 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3/files/jelly_100K.jelly.gz)</abbr> | – | <abbr title="701,278 stream elements; 81,348,248 statements">[Full (47.7 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.0.3/files/jelly_full.jelly.gz)</abbr>
-[citypulse-traffic-graphs](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3) | <abbr title="10,000 stream elements; 370,000 statements">[10K (3.3 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/jelly_10K.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,700,000 statements">[100K (32.9 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/jelly_100K.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 37,000,000 statements">[1M (330.3 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/jelly_1M.jelly.gz)</abbr> | <abbr title="4,382,599 stream elements; 162,156,163 statements">[Full (1.4 GB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.0.3/files/jelly_full.jelly.gz)</abbr>
-[nanopubs](https://w3id.org/riverbench/datasets/nanopubs/1.0.3) | <abbr title="10,000 stream elements; 340,000 statements">[10K (2.9 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/jelly_10K.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,307,350 statements">[100K (29.6 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/jelly_100K.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 33,423,542 statements">[1M (332.7 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/jelly_1M.jelly.gz)</abbr> | <abbr title="5,000,000 stream elements; 171,885,662 statements">[Full (1.5 GB)](https://w3id.org/riverbench/datasets/nanopubs/1.0.3/files/jelly_full.jelly.gz)</abbr>
+[assist-iot-weather-graphs](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0) | <abbr title="10,000 stream elements; 1,160,000 statements">[10K (687.2 KB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/jelly_10K.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 11,600,000 statements">[100K (6.6 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/jelly_100K.jelly.gz)</abbr> | – | <abbr title="701,278 stream elements; 81,348,248 statements">[Full (46.6 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/jelly_full.jelly.gz)</abbr>
+[citypulse-traffic-graphs](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0) | <abbr title="10,000 stream elements; 370,000 statements">[10K (2.9 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_10K.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,700,000 statements">[100K (28.9 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_100K.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 37,000,000 statements">[1M (288.1 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_1M.jelly.gz)</abbr> | <abbr title="4,382,599 stream elements; 162,156,163 statements">[Full (1.2 GB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_full.jelly.gz)</abbr>
+[nanopubs](https://w3id.org/riverbench/datasets/nanopubs/1.1.0) | <abbr title="10,000 stream elements; 340,000 statements">[10K (2.2 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_10K.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,307,350 statements">[100K (22.6 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_100K.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 33,423,542 statements">[1M (256.1 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_1M.jelly.gz)</abbr> | <abbr title="5,000,000 stream elements; 171,885,662 statements">[Full (1.1 GB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_full.jelly.gz)</abbr>
+
+### Jelly-RDF 1.2 distributions
+
+Dataset | 10K | 100K | 1M | Full
+--- | --- | --- | --- | ---
+[assist-iot-weather-graphs](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0) | <abbr title="10,000 stream elements; 1,160,000 statements">[10K (351.2 KB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/jelly_10K.2.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 11,600,000 statements">[100K (3.4 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/jelly_100K.2.jelly.gz)</abbr> | – | <abbr title="701,278 stream elements; 81,348,248 statements">[Full (23.7 MB)](https://w3id.org/riverbench/datasets/assist-iot-weather-graphs/1.1.0/files/jelly_full.2.jelly.gz)</abbr>
+[citypulse-traffic-graphs](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0) | <abbr title="10,000 stream elements; 370,000 statements">[10K (2.7 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_10K.2.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,700,000 statements">[100K (26.7 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_100K.2.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 37,000,000 statements">[1M (265.9 MB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_1M.2.jelly.gz)</abbr> | <abbr title="4,382,599 stream elements; 162,156,163 statements">[Full (1.1 GB)](https://w3id.org/riverbench/datasets/citypulse-traffic-graphs/1.1.0/files/jelly_full.2.jelly.gz)</abbr>
+[nanopubs](https://w3id.org/riverbench/datasets/nanopubs/1.1.0) | <abbr title="10,000 stream elements; 340,000 statements">[10K (1.9 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_10K.2.jelly.gz)</abbr> | <abbr title="100,000 stream elements; 3,307,350 statements">[100K (19.4 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_100K.2.jelly.gz)</abbr> | <abbr title="1,000,000 stream elements; 33,423,542 statements">[1M (222.1 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_1M.2.jelly.gz)</abbr> | <abbr title="5,000,000 stream elements; 171,885,662 statements">[Full (979.9 MB)](https://w3id.org/riverbench/datasets/nanopubs/1.1.0/files/jelly_full.2.jelly.gz)</abbr>

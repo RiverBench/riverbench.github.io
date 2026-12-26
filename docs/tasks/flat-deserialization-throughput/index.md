@@ -1,6 +1,6 @@
-<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 2.1.0</abbr></div></div>
+<div markdown class="rb-top-buttons"><div markdown>[:material-link-variant: Permanent URL](https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput "Link to the permanent URL of this resource.")</div><div markdown><abbr title="This page corresponds to a stable release of RiverBench, so it cannot be edited. If you want to edit this page, go to the development version by selecting 'dev' from the version selector in the top navigation bar.">:material-lock-check: Stable: 3.0.0</abbr></div></div>
 
-# Task: Flat RDF deserialization throughput (2.1.0)
+# Task: Flat RDF deserialization throughput (3.0.0)
 
 Task identifier: `flat-deserialization-throughput`
 
@@ -23,7 +23,7 @@ The task consists of deserializing serialized RDF data stored in memory to a fla
 
 ### Metrics
 
-The primary metric is the throughput of the deserialization process, measured in RDF statements (triples or quads) per second. This is calculated as the total number of RDF statements deserialized divided by the total time taken to deserialize them.
+- **Deserialization throughput** – the primary metric, measured in RDF statements (triples or quads) per second. This is calculated as the total number of RDF statements deserialized divided by the total time taken to deserialize them.
 
 
 ## Results
@@ -47,9 +47,9 @@ The primary metric is the throughput of the deserialization process, measured in
 
 !!! info
 
-    :fontawesome-solid-diagram-project: Download this metadata in RDF: **[Turtle](https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput.ttl)**, **[N-Triples](https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput.nt)**, **[RDF/XML](https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput.rdf)**, **[Jelly](https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput.jelly)**
+    :fontawesome-solid-diagram-project: Download this metadata in RDF: **[Turtle](https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput.ttl)**, **[N-Triples](https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput.nt)**, **[RDF/XML](https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput.rdf)**, **[Jelly](https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput.jelly)**, **[Jelly 1.2](https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput.2.jelly)**
     <br>:material-github: Source repository: **[category-flat](https://github.com/RiverBench/category-flat)**
-    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput`](https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput)
+    <br><abbr title="The permanent URL is guaranteed to never change and also allows for retrieving machine-readable metadata in RDF. You should always use permanent URLs to refer to tasks, profiles, or datasets in RiverBench.">:material-link-variant: Permanent URL:</abbr> [`https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput`](https://w3id.org/riverbench/v/3.0.0/tasks/flat-deserialization-throughput)
 
 
 
@@ -58,14 +58,14 @@ The primary metric is the throughput of the deserialization process, measured in
 - **<abbr title="A name given to the resource.">Title</abbr>**: Flat RDF deserialization throughput _(<abbr title="English">en</abbr>)_
 - **<abbr title="An account of the resource.">Description</abbr>**: A benchmark task measuring the throughput (in statements per second) of deserializing a byte stream into a flat sequence of RDF triples or RDF quads. _(<abbr title="English">en</abbr>)_
 - **<abbr title="An unambiguous reference to the resource within a given context.">Identifier</abbr>**: `flat-deserialization-throughput`
-- **<abbr title="Version tag of an artifact">Has version</abbr>**: 2.1.0
+- **<abbr title="The version indicator (name or identifier) of a resource.">Version</abbr>**: 3.0.0
 - **<abbr title="An entity responsible for making the resource.">Creator</abbr>**: 
     - **<abbr title="A name for some thing.">Name</abbr>**: Piotr Sowiński
     - **<abbr title="A short informal nickname characterising an agent (includes login identifiers, IRC and other chat nicknames).">Nickname</abbr>**: Ostrzyciel
-    - **<abbr title="This axiom needed so that Protege loads DCAT2 without errors.">Homepage</abbr>**:     
+    - **<abbr title="This axiom needed so that Protege loads DCAT 3 without errors.">Homepage</abbr>**:     
         -  ([https://orcid.org/0000-0002-2543-9461](https://orcid.org/0000-0002-2543-9461))
         - Ostrzyciel ([https://github.com/Ostrzyciel](https://github.com/Ostrzyciel))
-- **<abbr title="Indicates that the subject (either a task or a profile) is in benchmark category. This property is functional (each task/profile must be in exactly one benchmark category).">In benchmark category</abbr>**: [flat (2.1.0)](https://w3id.org/riverbench/v/2.1.0/categories/flat)
-- **<abbr title="Indicates the benchmark suite to which a dataset or profile belongs">In suite</abbr>**: [RiverBench (2.1.0)](https://w3id.org/riverbench/v/2.1.0)
-- **<abbr title="An established standard to which the described resource conforms.">Conforms To</abbr>**: Metadata ([https://w3id.org/riverbench/schema/metadata](https://w3id.org/riverbench/schema/metadata))
+- **<abbr title="Indicates that the subject (either a task or a profile) is in benchmark category. This property is functional (each task/profile must be in exactly one benchmark category).">In benchmark category</abbr>**: [flat (3.0.0)](https://w3id.org/riverbench/v/3.0.0/categories/flat)
+- **<abbr title="The previous version of a resource in a lineage [PAV].">Previous version</abbr>**: [flat-deserialization-throughput (2.1.0)](https://w3id.org/riverbench/v/2.1.0/tasks/flat-deserialization-throughput)
+- **<abbr title="Indicates the benchmark suite to which a dataset or profile belongs">In suite</abbr>**: [RiverBench (3.0.0)](https://w3id.org/riverbench/v/3.0.0)
 
